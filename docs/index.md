@@ -21,7 +21,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 - [x] [4. Midiendo las estimaciones](temporada-1/04-midiendo-las-estimaciones.md)
 - [x] [5. Indicadores de calidad](temporada-1/05-indicadores-de-calidad.md)
 - [x] [6. Exploradores del balance](temporada-1/06-exploradores-del-balance.md)
-- [ ] 7. Flujos de efectivo
+- [x] [7. Flujos de efectivo](temporada-1/07-flujos-de-efectivo.md)
 - [ ] 8. La checklist de filtrado
 - [ ] 9. Ejercicios prácticos I
 - [ ] 10. Ejercicios prácticos II
