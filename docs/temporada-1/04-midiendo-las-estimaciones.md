@@ -27,17 +27,20 @@
 - Prerrequisito: [dividendo](03-el-lenguaje-del-beneficio.md) — Parte de los beneficios que una empresa reparte entre sus socios.
 - Prerrequisito: [precio](01-el-origen-del-inversor.md) — Cantidad a la que se negocia una acción en un momento dado.
 - Prerrequisito: [valor](01-el-origen-del-inversor.md) — Lo que vale una empresa según lo que gana y lo que posee.
-- Este concepto se explica aquí por primera vez: consenso de analistas.
-- Este concepto se explica aquí por primera vez: cobertura de analistas.
-- Este concepto se explica aquí por primera vez: dispersión del consenso.
-- Este concepto se explica aquí por primera vez: múltiplo.
-- Este concepto se explica aquí por primera vez: PER.
-- Este concepto se explica aquí por primera vez: capitalización bursátil.
-- Este concepto se explica aquí por primera vez: valor de empresa (EV).
-- Este concepto se explica aquí por primera vez: EV/EBIT.
-- Este concepto se explica aquí por primera vez: flujo de caja libre.
-- Este concepto se explica aquí por primera vez: Price/Free Cash Flow.
-- Este concepto se explica aquí por primera vez: Dividend Yield.
+
+Estos conceptos se explican aquí por primera vez:
+
+- consenso de analistas
+- cobertura de analistas
+- dispersión del consenso
+- múltiplo
+- PER
+- capitalización bursátil
+- valor de empresa (EV)
+- EV/EBIT
+- flujo de caja libre
+- Price/Free Cash Flow
+- Dividend Yield
 
 En el capítulo 3 leíste el pasado escalón a escalón. Aquí añades una segunda pasada: primero, qué espera el mercado para los próximos años; después, cuánto estás pagando hoy por ese negocio. El resultado no decide por sí solo una compra. Decide si la empresa merece seguir en la lista de estudio del capítulo 8.
 
@@ -55,7 +58,8 @@ Sirve como orientación inicial para tres preguntas:
 
 La plataforma que uses puede mostrar la previsión como media o mediana de los analistas. La diferencia práctica para ti es pequeña al principio: lo importante es el orden de magnitud, el ritmo de crecimiento y si los analistas se parecen entre sí o están muy separados.
 
-Ejemplo inventado, con Muebles Alba, la empresa ficticia del capítulo 3:
+!!! example "Ejemplo"
+    
 
 | Concepto | Año pasado real | Próximo año estimado | Segundo año estimado |
 |---|---:|---:|---:|
@@ -119,7 +123,8 @@ El PER mira el negocio desde el accionista: beneficio neto ya descontados intere
 
 La **capitalización bursátil** es lo que valen juntas todas las acciones: precio por acción multiplicado por el número de acciones. El **valor de empresa (EV)** suma a esa capitalización la deuda neta, es decir, la deuda financiera menos la caja disponible. Dicho de forma sencilla: lo que costaría hacerse cargo de toda la empresa, acciones y deuda incluidas, en lugar de comprar solo la parte de los accionistas.
 
-Ejemplo inventado con Muebles Alba y el precio anterior de 18,75 €:
+!!! example "Ejemplo"
+    
 
 - Acciones actuales: 50.000.
 - Capitalización bursátil: 18,75 € × 50.000 = 937.500 €.
@@ -138,7 +143,8 @@ El PER y el EV/EBIT parten del beneficio contable. El **flujo de caja libre** pa
 
 El **Price/Free Cash Flow** compara lo que pagas con esa caja anual. Puede expresarse como capitalización bursátil dividida entre el flujo de caja libre total, o como precio por acción dividido entre flujo de caja libre por acción; el resultado es el mismo si se usan las mismas acciones en ambos lados.
 
-Ejemplo inventado con Muebles Alba: si la caja operativa fuera de 100.000 € y la inversión necesaria en activos fuera de 40.000 €, el flujo de caja libre sería de 60.000 €. Con una capitalización de 937.500 €:
+!!! example "Ejemplo"
+    si la caja operativa fuera de 100.000 € y la inversión necesaria en activos fuera de 40.000 €, el flujo de caja libre sería de 60.000 €. Con una capitalización de 937.500 €:
 
 - Price/Free Cash Flow = 937.500 / 60.000 ≈ 15,6.
 
@@ -150,7 +156,8 @@ Su debilidad también es visible: un solo año puede ser anómalo si la inversi�
 
 El **Dividend Yield** es el dividendo por acción dividido entre el precio de la acción, en porcentaje. Responde a una pregunta muy concreta: por cada 100 € que pago por la acción, ¿cuánto dividendo anual por acción representa el precio actual?
 
-Ejemplo inventado con Muebles Alba: el dividendo por acción del capítulo 3 era de 0,60 €, con un payout del 40 % sobre un beneficio neto de 75.000 €. A un precio de 18,75 €:
+!!! example "Ejemplo"
+    el dividendo por acción del capítulo 3 era de 0,60 €, con un payout del 40 % sobre un beneficio neto de 75.000 €. A un precio de 18,75 €:
 
 - Dividend Yield = 0,60 / 18,75 = 3,2 %.
 
@@ -163,7 +170,8 @@ Ningún múltiplo se interpreta en el aire. Esta lección propone dos comparacio
 1. **Contra su histórico normalizado.** Mira el rango habitual del PER, del EV/EBIT, del Price/Free Cash Flow y del Dividend Yield durante los últimos años, excluyendo los picos y valles extraordinarios. ¿El múltiplo de hoy está por debajo, en línea o por encima de ese rango? Una acción a PER 15 puede ser cara si su rango normal fue 10-13, o normal si osciló habitualmente entre 14 y 18.
 2. **Contra el crecimiento que se espera.** Pregunta si el múltiplo encaja con el crecimiento de ventas, EBIT y BPA del consenso y con el crecimiento que la empresa ya mostró. Un PER 20 sostenido mientras el BPA crecía al 10 % anual cuenta otra historia que el mismo PER 20 cuando el crecimiento esperado ha bajado al 5 %: en el segundo caso, el mercado podría seguir pagando el crecimiento de antes.
 
-Ejemplo inventado: Muebles Alba cotiza hoy a un PER 15, dentro de un rango histórico inventado de 10 a 18, con mediana en 14. Ese 15 no es una ganga ni un exceso por sí solo. La pregunta siguiente es si el consenso acierta al esperar un BPA un 20 % mayor el próximo año. Si esa previsión se cumple, el PER adelantado de 12,5 encaja con ese rango; si el BPA se estanca, el precio ya está pagando un crecimiento que no llega.
+!!! example "Ejemplo"
+    Muebles Alba cotiza hoy a un PER 15, dentro de un rango histórico inventado de 10 a 18, con mediana en 14. Ese 15 no es una ganga ni un exceso por sí solo. La pregunta siguiente es si el consenso acierta al esperar un BPA un 20 % mayor el próximo año. Si esa previsión se cumple, el PER adelantado de 12,5 encaja con ese rango; si el BPA se estanca, el precio ya está pagando un crecimiento que no llega.
 
 La misma lógica se aplica a los demás ratios. Un EV/EBIT por debajo de su rango histórico abre una pregunta, no da una respuesta: ¿está barata la actividad o el mercado espera un deterioro del EBIT? Un Price/Free Cash Flow fuera de rango puede ser una anomalía de un año. Un Dividend Yield alto frente a su histórico obliga a revisar la sostenibilidad del dividendo antes que a celebrarlo.
 
@@ -183,13 +191,14 @@ La conclusión de este bloque tampoco es «compra» o «no compra». Es una fras
 
 ## El ejemplo del curso
 
-La lección continúa el trabajo iniciado en el capítulo 3 con las mismas tres empresas: Otis, FedEx y MSCI. Para cada una se completan las estimaciones de los analistas y la valoración actual frente a su historia, como continuación de la ficha de cuenta de resultados ya rellenada.
+!!! example "El caso de la lección"
+    La lección continúa el trabajo iniciado en el capítulo 3 con las mismas tres empresas: Otis, FedEx y MSCI. Para cada una se completan las estimaciones de los analistas y la valoración actual frente a su historia, como continuación de la ficha de cuenta de resultados ya rellenada.
 
-En las estimaciones se busca, con palabras propias: si el consenso espera crecimiento de ventas a tres o cinco años y a qué ritmo, si el EBIT también crecería y más deprisa que las ventas, y si el BPA proyectado sigue subiendo o se detiene. Se comprueba además si hay suficientes analistas siguiendo a la empresa y si unas previsiones cercanas débiles conviven con una mejora a medio plazo que pueda deberse a un problema transitorio.
+    En las estimaciones se busca, con palabras propias: si el consenso espera crecimiento de ventas a tres o cinco años y a qué ritmo, si el EBIT también crecería y más deprisa que las ventas, y si el BPA proyectado sigue subiendo o se detiene. Se comprueba además si hay suficientes analistas siguiendo a la empresa y si unas previsiones cercanas débiles conviven con una mejora a medio plazo que pueda deberse a un problema transitorio.
 
-En la valoración se contrasta cada múltiplo con su propio pasado normalizado: el PER de hoy y su relación con el crecimiento esperado, el EV/EBIT como mirada al negocio operativo completo, el Price/Free Cash Flow frente a su rango habitual teniendo en cuenta lo volátil que puede ser la caja de un año, y el Dividend Yield frente a su histórico, siempre ligando un yield alto a un dividendo que debe poder sostenerse.
+    En la valoración se contrasta cada múltiplo con su propio pasado normalizado: el PER de hoy y su relación con el crecimiento esperado, el EV/EBIT como mirada al negocio operativo completo, el Price/Free Cash Flow frente a su rango habitual teniendo en cuenta lo volátil que puede ser la caja de un año, y el Dividend Yield frente a su histórico, siempre ligando un yield alto a un dividendo que debe poder sostenerse.
 
-De ese contraste sale la enseñanza central del capítulo: no basta un número aislado. Hay que conectar el crecimiento que se espera con lo que el mercado cobra hoy por él y con lo que cobró en épocas de crecimiento parecido. Solo entonces se puede distinguir un descuento real de un precio simplemente bajo porque el negocio empeora.
+    De ese contraste sale la enseñanza central del capítulo: no basta un número aislado. Hay que conectar el crecimiento que se espera con lo que el mercado cobra hoy por él y con lo que cobró en épocas de crecimiento parecido. Solo entonces se puede distinguir un descuento real de un precio simplemente bajo porque el negocio empeora.
 
 ## Errores típicos de principiante
 

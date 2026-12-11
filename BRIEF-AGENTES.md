@@ -37,16 +37,38 @@ Eres un subagente. Te asignan UNA lección. Escribes UN fichero. Nada más.
 ## Antes de empezar
 
 - Prerrequisito: [concepto](../temporada-X/NN-fichero.md) — una línea de qué es.
-- Si algo es nuevo aquí, dilo: "Este concepto se explica aquí por primera vez".
+(una viñeta por prerrequisito)
+
+Estos conceptos se explican aquí por primera vez:
+
+- Concepto nuevo 1
+- Concepto nuevo 2
+
+(La frase va UNA sola vez, seguida de la lista con una viñeta por concepto.
+Nunca repitas la frase por concepto. Si no hay conceptos nuevos, omite ambos.)
 
 ## Conceptos desde cero
 
 Explicación paso a paso. Cada concepto nuevo: nombre en negrita, qué es en
 1-3 frases, y un ejemplo numérico diminuto e inventado si ayuda (empresa ficticia).
+Todo ejemplo que sea un caso separado va en su propio callout, nunca mezclado
+en el párrafo de explicación:
+
+!!! example "Ejemplo"
+    Ejemplo numérico inventado, en su propio bloque.
+
+(Un caso de una sola frase puede quedarse dentro del párrafo. No abuses.)
 
 ## El ejemplo del curso
 
 Qué empresa o caso usa la lección y qué se aprende de él, con palabras propias.
+Todo el contenido de esta sección va dentro de un único callout:
+
+!!! example "El caso de la lección"
+    El caso, con palabras propias.
+
+(Si la sección son tablas extensas, déjala fuera del callout: una tabla no se
+envuelve. Si no hay caso, dilo en una línea y omite el callout.)
 
 ## Errores típicos de principiante
 

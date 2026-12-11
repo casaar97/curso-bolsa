@@ -19,8 +19,11 @@
 - Prerrequisito: [ROE](05-indicadores-de-calidad.md) — Beneficio neto dividido entre el patrimonio neto; rentabilidad sobre los fondos de los accionistas.
 - Prerrequisito: [balance de situación](06-exploradores-del-balance.md) — Foto en una fecha de lo que la empresa tiene, debe y ha puesto de sus accionistas.
 - Prerrequisito: [conversión en efectivo del beneficio](07-flujos-de-efectivo.md) — Flujo de caja operativo dividido entre el beneficio neto; parte del beneficio que llega como caja operativa.
-- Este concepto se explica aquí por primera vez: checklist de evaluación preliminar.
-- Este concepto se explica aquí por primera vez: ojo clínico.
+
+Estos conceptos se explican aquí por primera vez:
+
+- checklist de evaluación preliminar
+- ojo clínico
 
 Este capítulo no añade una fórmula nueva. Junta las fichas de los capítulos 2 a 7 en el orden en que un profesional las pasa antes de gastar horas en un análisis profundo. Si un bloque te suena vacío, vuelve a su capítulo y completa ese dato antes de seguir: la checklist no sustituye el aprendizaje, lo pone a prueba.
 
@@ -69,7 +72,8 @@ El bloque 2 es la lectura de la cuenta de resultados del cap. 3, resumida:
 - **Márgenes bruto, operativo y neto:** nivel y, sobre todo, dirección. Un margen bruto que aguanta y un operativo eficiente hablan de poder de precios y buena gestión.
 - **BPA diluido y payout:** cuánto toca por acción tras contar posibles acciones futuras, y si lo repartido es sostenible.
 
-Ejemplo breve de frase de cierre, inventada: «Las ventas crecen al 6 % anual en diez años, el margen bruto es estable y el operativo mejora; el BPA diluido crece más que el beneficio por recompras, y hay que comprobar a qué precio se hicieron». Ya tienes una duda concreta para el bloque de caja y el de precio, sin haber decidido nada todavía.
+!!! example "Ejemplo"
+    «Las ventas crecen al 6 % anual en diez años, el margen bruto es estable y el operativo mejora; el BPA diluido crece más que el beneficio por recompras, y hay que comprobar a qué precio se hicieron». Ya tienes una duda concreta para el bloque de caja y el de precio, sin haber decidido nada todavía.
 
 ### 4. Bloques 3 y 4: rinde bien y está en buena forma
 
@@ -155,11 +159,12 @@ Ninguna de las tres salidas es comprar o vender. La compra exige tesis y valorac
 
 ## El ejemplo del curso
 
-La página del capítulo anuncia que la clase es práctica en sí misma y que no trae ejercicios propuestos aparte. El recorrido completo se vio en directo en clase sobre Bosideng, cuya plantilla de checklist cumplimentada enlaza la propia página entre los recursos del capítulo.
+!!! example "El caso de la lección"
+    La página del capítulo anuncia que la clase es práctica en sí misma y que no trae ejercicios propuestos aparte. El recorrido completo se vio en directo en clase sobre Bosideng, cuya plantilla de checklist cumplimentada enlaza la propia página entre los recursos del capítulo.
 
-Bosideng sirve, por tanto, como demostración del orden de trabajo sobre una empresa real: partir del negocio y sus marcas, pasar por rentabilidad, solidez, caja, estimaciones y valoración de mercado, rellenando la misma plantilla. La página no publica el veredicto ni las cifras de esa ficha en texto, así que este capítulo no afirma si aquella empresa concreta pasó el filtro: lo que se traslada aquí es el método, no una conclusión copiada.
+    Bosideng sirve, por tanto, como demostración del orden de trabajo sobre una empresa real: partir del negocio y sus marcas, pasar por rentabilidad, solidez, caja, estimaciones y valoración de mercado, rellenando la misma plantilla. La página no publica el veredicto ni las cifras de esa ficha en texto, así que este capítulo no afirma si aquella empresa concreta pasó el filtro: lo que se traslada aquí es el método, no una conclusión copiada.
 
-El ejemplo enseña además el límite del filtro que la lección subraya desde la primera línea de la página: una empresa puede ganar dinero y no generar caja, crecer y destruir valor, o cotizar con una valoración atractiva mientras su negocio pierde fuelle. Por eso la checklist no suma notas de forma mecánica: obliga a contar, bloque a bloque, la misma historia varias veces y a quedarse con la frase que mejor sobrevive al cruce.
+    El ejemplo enseña además el límite del filtro que la lección subraya desde la primera línea de la página: una empresa puede ganar dinero y no generar caja, crecer y destruir valor, o cotizar con una valoración atractiva mientras su negocio pierde fuelle. Por eso la checklist no suma notas de forma mecánica: obliga a contar, bloque a bloque, la misma historia varias veces y a quedarse con la frase que mejor sobrevive al cruce.
 
 ## Errores típicos de principiante
 

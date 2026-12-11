@@ -19,19 +19,22 @@
 - Prerrequisito: [KPI](02-empezar-a-ver.md) — Indicador clave y medible que muestra cómo va una parte importante del negocio.
 - Prerrequisito: [primer examen preliminar](02-empezar-a-ver.md) — Primera revisión breve para decidir si una empresa merece un estudio más profundo.
 - Prerrequisito: [dividendo](01-el-origen-del-inversor.md) — Parte de los beneficios que una empresa reparte entre sus socios.
-- Este concepto se explica aquí por primera vez: cuenta de resultados.
-- Este concepto se explica aquí por primera vez: CAGR.
-- Este concepto se explica aquí por primera vez: escisión.
-- Este concepto se explica aquí por primera vez: beneficio bruto.
-- Este concepto se explica aquí por primera vez: margen bruto.
-- Este concepto se explica aquí por primera vez: depreciación y amortización.
-- Este concepto se explica aquí por primera vez: EBIT.
-- Este concepto se explica aquí por primera vez: EBITDA.
-- Este concepto se explica aquí por primera vez: beneficio neto.
-- Este concepto se explica aquí por primera vez: margen neto.
-- Este concepto se explica aquí por primera vez: BPA diluido.
-- Este concepto se explica aquí por primera vez: payout.
-- Este concepto se explica aquí por primera vez: recompra de acciones.
+
+Estos conceptos se explican aquí por primera vez:
+
+- cuenta de resultados
+- CAGR
+- escisión
+- beneficio bruto
+- margen bruto
+- depreciación y amortización
+- EBIT
+- EBITDA
+- beneficio neto
+- margen neto
+- BPA diluido
+- payout
+- recompra de acciones
 
 En el capítulo 2 hiciste un primer vistazo de cinco minutos con tres series. Aquí no repites ese vistazo: bajas por la cuenta de resultados completa y conviertes cada escalón en una pregunta de filtrado. Este capítulo cubre solo el primer bloque de la checklist. Las estimaciones y los múltiplos vienen en el capítulo 4, y la checklist completa se reúne en el capítulo 8.
 
@@ -57,7 +60,8 @@ En cada escalón respondes a una pregunta distinta. Si te saltas un escalón, co
 
 Las ventas ya las conoces del capítulo 2. Aquí añades una matización importante: una venta se apunta cuando la empresa entrega el producto o el servicio y emite la factura, no cuando el cliente paga. Ventas en la cuenta de resultados no significa dinero ya en caja.
 
-Ejemplo inventado: Muebles Alba entrega unos escritorios por 50.000 € y el cliente pagará a sesenta días. Esos 50.000 € ya cuentan como ventas este año, aunque la caja llegue más tarde. Una empresa puede mostrar ventas grandes y, al mismo tiempo, pasarlo mal para pagar sus gastos corrientes si tarda en cobrar. Ese desfase se verá en el balance, en el capítulo 6. Por ahora quédate con la frase simple: las ventas dicen qué se ha vendido, no qué se ha cobrado.
+!!! example "Ejemplo"
+    Muebles Alba entrega unos escritorios por 50.000 € y el cliente pagará a sesenta días. Esos 50.000 € ya cuentan como ventas este año, aunque la caja llegue más tarde. Una empresa puede mostrar ventas grandes y, al mismo tiempo, pasarlo mal para pagar sus gastos corrientes si tarda en cobrar. Ese desfase se verá en el balance, en el capítulo 6. Por ahora quédate con la frase simple: las ventas dicen qué se ha vendido, no qué se ha cobrado.
 
 La primera pregunta de la checklist es si las ventas crecen, y cuánto han crecido. La lección pide mirar al menos diez años, y mejor quince o veinte. Cinco años se quedan cortos: en cinco años puede haber una moda pasajera, una crisis puntual o un hecho extraordinario que deforma la foto. Con diez a veinte años ves tendencias y ves cómo se comportó la empresa en ciclos económicos distintos, sin analizar cada año en detalle.
 
@@ -77,7 +81,8 @@ Para ponerle número a la tendencia se usa el **CAGR** (*compound annual growth 
 | 2-4 % | Débil. Apenas por encima de una inflación media en torno al 2 %. |
 | Menos del 2 % | Sin crecimiento real. El negocio está estancado o retrocede en términos reales. |
 
-Ejemplo inventado: si unas ventas se duplican en diez años, el CAGR es aproximadamente un 7 % anual. Duplicar suena a mucho, pero repartido en diez años el ritmo es el de un negocio maduro y sano, no el de un cohete.
+!!! example "Ejemplo"
+    si unas ventas se duplican en diez años, el CAGR es aproximadamente un 7 % anual. Duplicar suena a mucho, pero repartido en diez años el ritmo es el de un negocio maduro y sano, no el de un cohete.
 
 La escala no es un examen que se aprueba o se suspende. Un crecimiento muy alto necesita explicación: puede venir de un boom temporal, de compras de empresas, de deuda o de una política agresiva. Pregunta siempre qué lo impulsó y si fue orgánico o comprado. Y si las ventas caen, la pregunta es el motivo: sector en declive, parte baja del ciclo, venta de una división, reorganización del negocio o simple pérdida de competitividad. De la respuesta depende si la empresa merece seguir en tu radar.
 
@@ -146,7 +151,8 @@ La pista más potente de este bloque es qué pasa cuando bajan las ventas. Compa
 - Si las ventas caen pero el margen apenas se resiente, la empresa tiene una estructura de **costes variables**: gran parte de sus costes bajan cuando bajan las ventas. Es un modelo ligero y flexible, que se adapta rápido.
 - Si el margen se hunde en cuanto las ventas caen un poco, la empresa carga con muchos **costes fijos** que no puede recortar —sueldos, oficinas, maquinaria, logística— aunque venda menos. Es más vulnerable en una crisis larga y puede entrar en pérdidas con facilidad.
 
-Ejemplo inventado: dos empresas pierden el 10 % de ventas en un mal año. Una reduce sus gastos operativos casi en la misma proporción y su margen operativo apenas se mueve. La otra mantiene los mismos gastos y su margen se desploma. Las ventas de las dos cayeron igual; la diferencia es la estructura de costes, y solo se ve mirando el margen en los años malos.
+!!! example "Ejemplo"
+    dos empresas pierden el 10 % de ventas en un mal año. Una reduce sus gastos operativos casi en la misma proporción y su margen operativo apenas se mueve. La otra mantiene los mismos gastos y su margen se desploma. Las ventas de las dos cayeron igual; la diferencia es la estructura de costes, y solo se ve mirando el margen en los años malos.
 
 ### 5. Beneficio neto y margen neto: el escalón que más engaña
 
@@ -172,7 +178,8 @@ Ya viste el BPA básico en el capítulo 2: el beneficio total dividido entre el 
 
 La idea es contar el reparto como si esas posibles acciones ya estuvieran en circulación. Si mañana aparecen, tu parte del beneficio total será menor, y el BPA diluido ya lo anticipa. Por eso es la versión más prudente y realista, y la que la lección recomienda usar siempre al hablar de BPA.
 
-Ejemplo inventado con Muebles Alba: beneficio neto de 75.000 €. Con 50.000 acciones actuales, el BPA básico sería 1,50 €. Si contamos también 10.000 acciones potenciales de planes de incentivos, el denominador diluido es 60.000 y el BPA diluido baja a 1,25 €. La empresa gana lo mismo; lo que cambia es cuántas bocas podrían repartirse ese beneficio.
+!!! example "Ejemplo"
+    beneficio neto de 75.000 €. Con 50.000 acciones actuales, el BPA básico sería 1,50 €. Si contamos también 10.000 acciones potenciales de planes de incentivos, el denominador diluido es 60.000 y el BPA diluido baja a 1,25 €. La empresa gana lo mismo; lo que cambia es cuántas bocas podrían repartirse ese beneficio.
 
 Lo que buscas en este bloque es una evolución, no una cifra mágica:
 
@@ -257,11 +264,12 @@ Esta pasada sigue siendo un filtro, no una decisión de compra. Sirve para respo
 
 ## El ejemplo del curso
 
-La lección ancla la lectura de las ventas en un caso ya visto en los ejercicios del capítulo 2: Warner Bros. Discovery. Al mirar su serie de ingresos aparece un salto enorme en el ejercicio 2022, demasiado grande para ser crecimiento ordinario de un año. La explicación no es que vendiera de pronto mucho más de lo mismo, sino una gran adquisición que añadió otra empresa entera a sus cuentas.
+!!! example "El caso de la lección"
+    La lección ancla la lectura de las ventas en un caso ya visto en los ejercicios del capítulo 2: Warner Bros. Discovery. Al mirar su serie de ingresos aparece un salto enorme en el ejercicio 2022, demasiado grande para ser crecimiento ordinario de un año. La explicación no es que vendiera de pronto mucho más de lo mismo, sino una gran adquisición que añadió otra empresa entera a sus cuentas.
 
-De ahí sale la regla práctica del capítulo: ante un salto en las ventas, busca primero el hecho corporativo antes de celebrar un crecimiento espectacular. Una adquisición infla las ventas sumando un negocio ajeno; una escisión las reduce separando una parte. Sin esa pregunta previa, la escala de CAGR clasifica mal empresas perfectamente normales.
+    De ahí sale la regla práctica del capítulo: ante un salto en las ventas, busca primero el hecho corporativo antes de celebrar un crecimiento espectacular. Una adquisición infla las ventas sumando un negocio ajeno; una escisión las reduce separando una parte. Sin esa pregunta previa, la escala de CAGR clasifica mal empresas perfectamente normales.
 
-La lección refuerza el bloque del dividendo con otro contraste. Dos empresas pagan hoy lo mismo por acción. Una reparte solo el 35 % de su beneficio, sigue creciendo y no depende de que todo salga bien. La otra reparte el 95 %, no crece y arrastra problemas de deuda. El importe recibido hoy es idéntico; la sostenibilidad del dividendo no. Por eso el payout se mira siempre junto al crecimiento y a la deuda, y no como un número aislado.
+    La lección refuerza el bloque del dividendo con otro contraste. Dos empresas pagan hoy lo mismo por acción. Una reparte solo el 35 % de su beneficio, sigue creciendo y no depende de que todo salga bien. La otra reparte el 95 %, no crece y arrastra problemas de deuda. El importe recibido hoy es idéntico; la sostenibilidad del dividendo no. Por eso el payout se mira siempre junto al crecimiento y a la deuda, y no como un número aislado.
 
 ## Errores típicos de principiante
 

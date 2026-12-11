@@ -14,14 +14,17 @@
 
 - Prerrequisito: [socio](01-el-origen-del-inversor.md) — dueño parcial de una empresa en proporción a sus acciones; y la diferencia entre precio y valor.
 - Prerrequisito: [interés compuesto](01-el-origen-del-inversor.md) — las ganancias se suman al capital y vuelven a generar ganancias; por eso importa si un negocio puede seguir creciendo durante años.
-- Este concepto se explica aquí por primera vez: modelo de negocio.
-- Este concepto se explica aquí por primera vez: Investor Relations.
-- Este concepto se explica aquí por primera vez: ventas.
-- Este concepto se explica aquí por primera vez: beneficio operativo.
-- Este concepto se explica aquí por primera vez: beneficio por acción (BPA).
-- Este concepto se explica aquí por primera vez: KPI o indicador clave.
-- Este concepto se explica aquí por primera vez: círculo de competencia.
-- Este concepto se explica aquí por primera vez: primer examen preliminar.
+
+Estos conceptos se explican aquí por primera vez:
+
+- modelo de negocio
+- Investor Relations
+- ventas
+- beneficio operativo
+- beneficio por acción (BPA)
+- KPI o indicador clave
+- círculo de competencia
+- primer examen preliminar
 
 No necesitas saber contabilidad para este capítulo. Solo necesitas leer tres gráficos con calma y escribir respuestas cortas. Los números se explican por primera vez aquí, en su forma más simple. El capítulo 3 los tratará con más detalle.
 
@@ -63,7 +66,8 @@ Y añade una quinta, de historia:
 
 La quinta pregunta no se responde con opiniones. Se responde mirando cifras pasadas: ventas, beneficio operativo y beneficio por acción. Esas tres series son el corazón del primer vistazo.
 
-Ejemplo inventado: la empresa ficticia Muebles Alba vende escritorios a oficinas. Cobra por cada escritorio y por la instalación. Las oficinas le pagan porque necesitan montar puestos de trabajo y Muebles Alba entrega e instala en una semana. En cinco años, sus ventas pasan de 800.000 € a 1.000.000 €. Con solo esos datos ya puedes decir qué hace, a quién vende, cómo cobra y que ha crecido algo. Todavía no sabes si es una buena inversión. Sabes dónde seguir mirando.
+!!! example "Ejemplo"
+    la empresa ficticia Muebles Alba vende escritorios a oficinas. Cobra por cada escritorio y por la instalación. Las oficinas le pagan porque necesitan montar puestos de trabajo y Muebles Alba entrega e instala en una semana. En cinco años, sus ventas pasan de 800.000 € a 1.000.000 €. Con solo esos datos ya puedes decir qué hace, a quién vende, cómo cobra y que ha crecido algo. Todavía no sabes si es una buena inversión. Sabes dónde seguir mirando.
 
 El vistazo completo cabe en cinco minutos:
 
@@ -82,7 +86,8 @@ Cinco minutos no dan un veredicto sobre el valor de una empresa. Dan tres result
 
 **Beneficio por acción (BPA)** es, en su forma más simple, el beneficio total de la empresa dividido entre el número de acciones. Como ser socio depende de tus acciones, el BPA interesa porque mira el beneficio desde el punto de vista de cada acción. Algunas plataformas muestran también una versión «diluida», que ajusta ese cálculo por posibles acciones futuras. Para este capítulo basta con seguir la dirección de la serie que muestre la plataforma, sin mezclar versiones distintas en la misma comparación.
 
-Ejemplo inventado con Muebles Alba en un año:
+!!! example "Ejemplo"
+    
 
 - Ventas: 1.000.000 €.
 - Coste de fabricar y vender esos muebles: 600.000 €.
@@ -170,19 +175,20 @@ Las interfaces, los planes gratuitos y los precios de estas herramientas cambian
 
 ## El ejemplo del curso
 
-La lección practica el primer vistazo con dos empresas reales y opuestas: Nike y Kering.
+!!! example "El caso de la lección"
+    La lección practica el primer vistazo con dos empresas reales y opuestas: Nike y Kering.
 
-**Nike** sirve para aprender el recorrido completo. Primero se lee qué hace la empresa: calzado y ropa deportiva. Después se dibujan las tres series en la plataforma de datos. Con los datos mostrados en la lección, hasta el ejercicio 2024, las ventas crecen de forma sostenida durante más de una década, y el beneficio operativo y el BPA crecen todavía más deprisa que las ventas. La conclusión inicial es prudente: vendiendo calzado le ha ido bien durante años, así que el negocio, en ese periodo, funcionó. Fíjate en lo que este ejemplo enseña y en lo que no enseña: enseña a leer tres gráficos seguidos y a formular una primera conclusión sobre el historial. No enseña que Nike sea hoy una buena compra ni a qué precio estaría barata. Eso exigiría capítulos posteriores.
+    **Nike** sirve para aprender el recorrido completo. Primero se lee qué hace la empresa: calzado y ropa deportiva. Después se dibujan las tres series en la plataforma de datos. Con los datos mostrados en la lección, hasta el ejercicio 2024, las ventas crecen de forma sostenida durante más de una década, y el beneficio operativo y el BPA crecen todavía más deprisa que las ventas. La conclusión inicial es prudente: vendiendo calzado le ha ido bien durante años, así que el negocio, en ese periodo, funcionó. Fíjate en lo que este ejemplo enseña y en lo que no enseña: enseña a leer tres gráficos seguidos y a formular una primera conclusión sobre el historial. No enseña que Nike sea hoy una buena compra ni a qué precio estaría barata. Eso exigiría capítulos posteriores.
 
-Con Nike la lección muestra también el recurso de emergencia: como no se localiza con claridad una presentación pensada para inversores, se acude a la página general «Sobre nosotros» de la empresa para entender el negocio, y las cifras se buscan después en la plataforma.
+    Con Nike la lección muestra también el recurso de emergencia: como no se localiza con claridad una presentación pensada para inversores, se acude a la página general «Sobre nosotros» de la empresa para entender el negocio, y las cifras se buscan después en la plataforma.
 
-**Kering**, un grupo de empresas de lujo, sirve para el caso contrario. Siguiendo el mismo recorrido, el historial es fuerte hasta 2021 y hay un giro brusco a partir de 2022: ventas que se quedan atrás y beneficios que caen con fuerza, más de la mitad desde sus máximos según los gráficos de la lección. Aquí el primer vistazo no da una conclusión sobre el negocio. Da una pregunta: ¿es una caída temporal o un problema estructural? «Temporal» significa que la causa puede pasar; «estructural» significa que la causa afecta al negocio de fondo y puede durar. Responder eso exige mirar el Investor Relations y los informes, no solo el gráfico.
+    **Kering**, un grupo de empresas de lujo, sirve para el caso contrario. Siguiendo el mismo recorrido, el historial es fuerte hasta 2021 y hay un giro brusco a partir de 2022: ventas que se quedan atrás y beneficios que caen con fuerza, más de la mitad desde sus máximos según los gráficos de la lección. Aquí el primer vistazo no da una conclusión sobre el negocio. Da una pregunta: ¿es una caída temporal o un problema estructural? «Temporal» significa que la causa puede pasar; «estructural» significa que la causa afecta al negocio de fondo y puede durar. Responder eso exige mirar el Investor Relations y los informes, no solo el gráfico.
 
-Los dos ejemplos juntos enseñan el método:
+    Los dos ejemplos juntos enseñan el método:
 
-- Un historial que mejora invita a seguir estudiando, no a comprar.
-- Un historial que empeora obliga a encontrar la causa antes de seguir.
-- En ambos casos, el precio de la acción no forma parte del primer vistazo.
+    - Un historial que mejora invita a seguir estudiando, no a comprar.
+    - Un historial que empeora obliga a encontrar la causa antes de seguir.
+    - En ambos casos, el precio de la acción no forma parte del primer vistazo.
 
 ## Errores típicos de principiante
 

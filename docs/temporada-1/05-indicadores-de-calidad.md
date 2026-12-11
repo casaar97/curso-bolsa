@@ -21,18 +21,21 @@
 - Prerrequisito: [payout](03-el-lenguaje-del-beneficio.md) — Dividendos pagados divididos entre el beneficio neto.
 - Prerrequisito: [recompra de acciones](03-el-lenguaje-del-beneficio.md) — Compra de acciones propias por la empresa, que reduce su número en circulación.
 - Prerrequisito: [flujo de caja libre](04-midiendo-las-estimaciones.md) — Dinero que genera el negocio tras cubrir su actividad y las inversiones necesarias en activos.
-- Este concepto se explica aquí por primera vez: patrimonio neto.
-- Este concepto se explica aquí por primera vez: ROE.
-- Este concepto se explica aquí por primera vez: deuda neta.
-- Este concepto se explica aquí por primera vez: NOPAT.
-- Este concepto se explica aquí por primera vez: capital invertido.
-- Este concepto se explica aquí por primera vez: ROIC.
-- Este concepto se explica aquí por primera vez: capital empleado.
-- Este concepto se explica aquí por primera vez: ROCE.
-- Este concepto se explica aquí por primera vez: coste de capital.
-- Este concepto se explica aquí por primera vez: creación de valor.
-- Este concepto se explica aquí por primera vez: tasa de reinversión.
-- Este concepto se explica aquí por primera vez: crecimiento estructural.
+
+Estos conceptos se explican aquí por primera vez:
+
+- patrimonio neto
+- ROE
+- deuda neta
+- NOPAT
+- capital invertido
+- ROIC
+- capital empleado
+- ROCE
+- coste de capital
+- creación de valor
+- tasa de reinversión
+- crecimiento estructural
 
 En el capítulo 3 leíste la cuenta de resultados: cuánto vende una empresa y cuánto le queda de cada euro vendido. En el 4 miraste qué espera el mercado y qué precio paga hoy. Aquí cambias de pregunta: con el capital que ya tiene dentro, ¿qué rentabilidad saca la empresa, la saca año tras año y cuánto de lo que gana se queda trabajando dentro? Crecer mucho no basta. Dos empresas pueden crecer al mismo ritmo y una necesitar invertir fortunas para hacerlo mientras la otra apenas invierte nada. La segunda es mejor negocio, y estos indicadores son como se demuestra.
 
@@ -71,7 +74,8 @@ La escala no sustituye a la comparación importante: el retorno frente a su **co
 
 Hay **creación de valor** cuando la empresa gana una rentabilidad superior al coste del capital empleado para generarla. Si el ROE queda por debajo del coste del patrimonio, o el ROIC por debajo del WACC, la empresa puede crecer y aun así destruir valor: el dinero rinde menos de lo que costó conseguirlo y estaría mejor colocado en otra alternativa. Un ROE positivo no basta; tiene que superar ese listón, año tras año.
 
-Ejemplo inventado para fijar la idea: si una empresa tiene un WACC inventado del 8 % y un ROIC sostenido del 11,25 %, crea valor porque cada euro invertido rinde más de lo que cuesta financiarlo. Si su ROIC fuera del 6 %, crecería vendiendo más pero perdiendo valor por el camino.
+!!! example "Ejemplo"
+    si una empresa tiene un WACC inventado del 8 % y un ROIC sostenido del 11,25 %, crea valor porque cada euro invertido rinde más de lo que cuesta financiarlo. Si su ROIC fuera del 6 %, crecería vendiendo más pero perdiendo valor por el camino.
 
 ### 3. La evolución manda: un año no dice casi nada
 
@@ -94,11 +98,13 @@ El numerador es el **NOPAT** (*net operating profit after taxes*): el beneficio 
 
 - NOPAT = EBIT × (1 − tipo impositivo efectivo).
 
-Ejemplo inventado con Muebles Alba: EBIT de 120.000 € y un tipo impositivo del 25 % dan un NOPAT de 90.000 €. No se restan los intereses porque el ROIC quiere medir la eficiencia pura de la actividad, sin la distorsión de cómo se financia la empresa. El beneficio neto ya lleva intereses e impuestos dentro; el NOPAT deja solo el motor operativo limpio de financiación.
+!!! example "Ejemplo"
+    EBIT de 120.000 € y un tipo impositivo del 25 % dan un NOPAT de 90.000 €. No se restan los intereses porque el ROIC quiere medir la eficiencia pura de la actividad, sin la distorsión de cómo se financia la empresa. El beneficio neto ya lleva intereses e impuestos dentro; el NOPAT deja solo el motor operativo limpio de financiación.
 
 El denominador es el **capital invertido**: el patrimonio neto más la **deuda neta**. La deuda neta es la deuda financiera con coste (préstamos, bonos, créditos) menos la caja disponible. Se le resta la caja porque lo que se quiere medir es el dinero que realmente está trabajando en el negocio; penalizar a una empresa por guardar efectivo sin invertirlo mezclaría dos preguntas distintas, y esa segunda pregunta la responde el ROCE.
 
-Ejemplo inventado: patrimonio neto de 500.000 €, deuda financiera total de 700.000 € y caja de 400.000 €.
+!!! example "Ejemplo"
+    patrimonio neto de 500.000 €, deuda financiera total de 700.000 € y caja de 400.000 €.
 
 - Deuda neta = 700.000 − 400.000 = 300.000 €.
 - Capital invertido = 500.000 + 300.000 = 800.000 €.
@@ -114,7 +120,8 @@ El **ROCE** (*return on capital employed*) parece lo mismo que el ROIC y no lo e
 
 - ROCE = EBIT ÷ capital empleado.
 
-Ejemplo inventado con las mismas cifras de Muebles Alba:
+!!! example "Ejemplo"
+    
 
 - Capital empleado = 500.000 + 700.000 = 1.200.000 €.
 - ROCE = 120.000 ÷ 1.200.000 = 10 %.
@@ -142,7 +149,8 @@ Un retorno alto no crece nada si todo el beneficio sale de la empresa. La **tasa
 
 Fíjate en la conexión con el capítulo 3. El payout solo cuenta los dividendos: en Muebles Alba, 30.000 € de dividendos sobre 75.000 € de beneficio dan un payout del 40 %, y retener tras dividendos sería el 60 %. Pero las recompras también devuelven dinero al socio y reducen el patrimonio neto, así que si las cuentas como devolución —que es como las trata esta fórmula— la parte que se queda dentro baja.
 
-Ejemplo inventado: beneficio neto de 75.000 €, dividendos de 30.000 € y recompras supuestas de 15.000 €.
+!!! example "Ejemplo"
+    beneficio neto de 75.000 €, dividendos de 30.000 € y recompras supuestas de 15.000 €.
 
 - Tasa de reinversión = (75.000 − 30.000 − 15.000) ÷ 75.000 = 40 %.
 
@@ -192,11 +200,12 @@ La conclusión de este bloque tampoco es «compra» o «no compra». Es una fras
 
 ## El ejemplo del curso
 
-La lección sitúa este bloque como el siguiente paso de la misma ficha que vienes rellenando desde los capítulos 3 y 4, ahora con la pregunta de calidad: para cada empresa se mira primero el ROE medio de los últimos años y su tendencia, después el ROIC medio frente a su coste de capital, luego el ROCE comparado con el ROIC para detectar caja sin emplear, a continuación la tasa de reinversión contando dividendos y recompras, y por último el crecimiento estructural que sale de combinar retorno y reinversión.
+!!! example "El caso de la lección"
+    La lección sitúa este bloque como el siguiente paso de la misma ficha que vienes rellenando desde los capítulos 3 y 4, ahora con la pregunta de calidad: para cada empresa se mira primero el ROE medio de los últimos años y su tendencia, después el ROIC medio frente a su coste de capital, luego el ROCE comparado con el ROIC para detectar caja sin emplear, a continuación la tasa de reinversión contando dividendos y recompras, y por último el crecimiento estructural que sale de combinar retorno y reinversión.
 
-La idea que sostiene todo el ejemplo es la del contraste entre crecer y crear valor: una empresa puede mostrar ventas y beneficios crecientes durante años y aun así rendir por debajo de su coste de capital, en cuyo caso está destruyendo valor mientras crece. Solo cuando el retorno sobre el capital es alto, estable o mejorando, y la reinversión es sostenida, el crecimiento tiene calidad. Por eso el orden de la ficha es exigente: si el ROE y el ROIC medios no convencen, el resto del estudio pierde sentido antes de llegar al balance.
+    La idea que sostiene todo el ejemplo es la del contraste entre crecer y crear valor: una empresa puede mostrar ventas y beneficios crecientes durante años y aun así rendir por debajo de su coste de capital, en cuyo caso está destruyendo valor mientras crece. Solo cuando el retorno sobre el capital es alto, estable o mejorando, y la reinversión es sostenida, el crecimiento tiene calidad. Por eso el orden de la ficha es exigente: si el ROE y el ROIC medios no convencen, el resto del estudio pierde sentido antes de llegar al balance.
 
-Este capítulo no trae cifras cerradas de ninguna empresa real en esta ficha, y la página indica que los ejercicios con este contenido se mandarán tras el capítulo 6. Las cifras de esta lección son, por tanto, las del ejemplo inventado de Muebles Alba, construido para que puedas repetir cada cálculo a mano antes de aplicarlo a empresas reales.
+    Este capítulo no trae cifras cerradas de ninguna empresa real en esta ficha, y la página indica que los ejercicios con este contenido se mandarán tras el capítulo 6. Las cifras de esta lección son, por tanto, las del ejemplo inventado de Muebles Alba, construido para que puedas repetir cada cálculo a mano antes de aplicarlo a empresas reales.
 
 ## Errores típicos de principiante
 

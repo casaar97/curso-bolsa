@@ -25,15 +25,18 @@
 - Prerrequisito: [balance de situación](06-exploradores-del-balance.md) — Foto en una fecha de lo que la empresa tiene, debe y ha puesto de sus accionistas.
 - Prerrequisito: [capital de trabajo](06-exploradores-del-balance.md) — Activo corriente menos pasivo corriente.
 - Prerrequisito: [ciclo de conversión de efectivo](06-exploradores-del-balance.md) — Días entre pagar el inventario y cobrar la venta, menos los días de pago a proveedores.
-- Este concepto se explica aquí por primera vez: estado de flujos de efectivo.
-- Este concepto se explica aquí por primera vez: flujo de caja operativo.
-- Este concepto se explica aquí por primera vez: capex.
-- Este concepto se explica aquí por primera vez: método indirecto.
-- Este concepto se explica aquí por primera vez: método directo.
-- Este concepto se explica aquí por primera vez: flujo de caja libre para la empresa (FCFF).
-- Este concepto se explica aquí por primera vez: flujo de caja libre para el accionista (FCFE).
-- Este concepto se explica aquí por primera vez: conversión en efectivo del beneficio.
-- Este concepto se explica aquí por primera vez: variación neta de caja.
+
+Estos conceptos se explican aquí por primera vez:
+
+- estado de flujos de efectivo
+- flujo de caja operativo
+- capex
+- método indirecto
+- método directo
+- flujo de caja libre para la empresa (FCFF)
+- flujo de caja libre para el accionista (FCFE)
+- conversión en efectivo del beneficio
+- variación neta de caja
 
 En el capítulo 3 leíste la película del ejercicio: ventas, gastos y beneficio. En el 6 abriste la foto del último día: caja, cobros, almacén, deuda y patrimonio. Este capítulo une ambas miradas y responde a la pregunta que ninguna de las dos contesta sola: ¿cuánto dinero entró y salió de verdad durante el año, y en qué lo gastó la empresa?
 
@@ -49,7 +52,8 @@ Tres desfases bastan para entenderlo:
 - **Gasto sin pago de este año.** La depreciación y amortización del capítulo 3 resta beneficio cada año por el desgaste de una máquina, pero el dinero salió el día en que se compró la máquina, no este año.
 - **Pago sin gasto.** Comprar una máquina, devolver el principal de un préstamo, pagar un dividendo o recomprar acciones sacan caja, pero no aparecen como gasto en la cuenta de resultados de ese año.
 
-Ejemplo inventado: Muebles Alba, la empresa ficticia de los capítulos anteriores, gana 75.000 € en el año. Si al mismo tiempo sus clientes le deben 20.000 € más que el año pasado, tiene 25.000 € más en almacén y ha comprado maquinaria por 40.000 €, ese beneficio de 75.000 € no significa que haya 75.000 € nuevos en la caja. El **estado de flujos de efectivo** existe para hacer esa traducción, periodo a periodo.
+!!! example "Ejemplo"
+    Muebles Alba, la empresa ficticia de los capítulos anteriores, gana 75.000 € en el año. Si al mismo tiempo sus clientes le deben 20.000 € más que el año pasado, tiene 25.000 € más en almacén y ha comprado maquinaria por 40.000 €, ese beneficio de 75.000 € no significa que haya 75.000 € nuevos en la caja. El **estado de flujos de efectivo** existe para hacer esa traducción, periodo a periodo.
 
 ### 2. Estado de flujos de efectivo: cuánto entró, cuánto salió y por qué puerta
 
@@ -242,9 +246,10 @@ Con los tres estados abiertos, la primera pasada de caja de cualquier empresa ca
 
 ## El ejemplo del curso
 
-La página de esta lección no presenta el caso cerrado de una empresa real con cifras para copiar. Describe la clase como el recorrido paso a paso del estado —primero operaciones, luego inversión y financiación—, la conexión con el balance y con la cuenta de resultados, y el cálculo práctico del flujo de caja libre para la empresa y para el accionista, con una checklist final para cualquier análisis: cuánto efectivo genera el negocio, en qué lo gasta y cuánto queda para el socio.
+!!! example "El caso de la lección"
+    La página de esta lección no presenta el caso cerrado de una empresa real con cifras para copiar. Describe la clase como el recorrido paso a paso del estado —primero operaciones, luego inversión y financiación—, la conexión con el balance y con la cuenta de resultados, y el cálculo práctico del flujo de caja libre para la empresa y para el accionista, con una checklist final para cualquier análisis: cuánto efectivo genera el negocio, en qué lo gasta y cuánto queda para el socio.
 
-Por eso las cifras trabajadas aquí son las del ejemplo inventado de Muebles Alba, continuado desde los capítulos 3 a 6: el mismo beneficio neto de 75.000 €, la misma depreciación de 20.000 €, el mismo NOPAT de 90.000 € y la misma caja final de 400.000 € del balance. La diferencia es que ahora ves el año entero en movimiento: cómo 75.000 € de beneficio se convierten en 60.000 € de caja operativa, cómo 40.000 € de capex y 45.000 € de reparto al accionista dejan la caja 5.000 € abajo pese a ganar dinero, y cómo el FCFF de 35.000 € y el FCFE de 40.000 € responden a preguntas distintas sobre ese mismo año.
+    Por eso las cifras trabajadas aquí son las del ejemplo inventado de Muebles Alba, continuado desde los capítulos 3 a 6: el mismo beneficio neto de 75.000 €, la misma depreciación de 20.000 €, el mismo NOPAT de 90.000 € y la misma caja final de 400.000 € del balance. La diferencia es que ahora ves el año entero en movimiento: cómo 75.000 € de beneficio se convierten en 60.000 € de caja operativa, cómo 40.000 € de capex y 45.000 € de reparto al accionista dejan la caja 5.000 € abajo pese a ganar dinero, y cómo el FCFF de 35.000 € y el FCFE de 40.000 € responden a preguntas distintas sobre ese mismo año.
 
 ## Errores típicos de principiante
 

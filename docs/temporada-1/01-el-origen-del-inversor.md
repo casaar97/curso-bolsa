@@ -13,15 +13,18 @@
 ## Antes de empezar
 
 - Prerrequisito: ninguno. Es la primera lección del curso y está pensada para quien no sabe nada de bolsa.
-- Este concepto se explica aquí por primera vez: inversión.
-- Este concepto se explica aquí por primera vez: acción.
-- Este concepto se explica aquí por primera vez: socio.
-- Este concepto se explica aquí por primera vez: bolsa o mercado bursátil.
-- Este concepto se explica aquí por primera vez: especulación.
-- Este concepto se explica aquí por primera vez: rentabilidad.
-- Este concepto se explica aquí por primera vez: interés compuesto.
-- Este concepto se explica aquí por primera vez: riesgo.
-- Este concepto se explica aquí por primera vez: dividendo.
+
+Estos conceptos se explican aquí por primera vez:
+
+- inversión
+- acción
+- socio
+- bolsa o mercado bursátil
+- especulación
+- rentabilidad
+- interés compuesto
+- riesgo
+- dividendo
 
 No necesitas conocimientos previos de contabilidad, economía ni matemáticas avanzadas. Solo necesitas saber sumar, restar y multiplicar cantidades pequeñas. Todo lo demás se construye paso a paso en este capítulo y en los siguientes.
 
@@ -39,7 +42,8 @@ Un objetivo claro ayuda a soportar los malos momentos. Si el dinero que invierte
 
 **Horizonte temporal** es el tiempo que puedes permitirte esperar sin tocar ese dinero. Cuanto más largo sea el horizonte, más margen hay para atravesar periodos malos.
 
-Ejemplo inventado: dos personas invierten 1.000 € en el mismo negocio ficticio. Una necesita el dinero en tres meses para una reforma urgente. La otra no lo necesita en quince años. El negocio es el mismo, pero la situación de cada una es muy distinta. A la primera, una bajada temporal le obliga a vender con pérdidas. La segunda puede esperar a que la situación se recupere, si el negocio sigue siendo bueno.
+!!! example "Ejemplo"
+    dos personas invierten 1.000 € en el mismo negocio ficticio. Una necesita el dinero en tres meses para una reforma urgente. La otra no lo necesita en quince años. El negocio es el mismo, pero la situación de cada una es muy distinta. A la primera, una bajada temporal le obliga a vender con pérdidas. La segunda puede esperar a que la situación se recupere, si el negocio sigue siendo bueno.
 
 Por eso este capítulo se llama “el origen del inversor”: antes de analizar empresas, hay que decidir desde dónde se invierte y para qué.
 
@@ -51,7 +55,8 @@ Por eso este capítulo se llama “el origen del inversor”: antes de analizar 
 
 La palabra clave es “real”. No vale la cantidad que desearías ahorrar si nunca salieras a cenar, ni la que sale de una tabla perfecta. Vale la que podrías mantener mes tras mes sin hacer trampas.
 
-Ejemplo inventado: Marta gana 1.800 € al mes y gasta unos 1.650 €. En un mes perfecto podría ahorrar 300 €, pero en un mes normal quedan unos 120 €. Su capacidad real es más parecida a 120 € que a 300 €.
+!!! example "Ejemplo"
+    Marta gana 1.800 € al mes y gasta unos 1.650 €. En un mes perfecto podría ahorrar 300 €, pero en un mes normal quedan unos 120 €. Su capacidad real es más parecida a 120 € que a 300 €.
 
 Si la capacidad real es pequeña, no pasa nada. La constancia durante muchos años pesa mucho más que empezar con una cantidad grande una sola vez. Este capítulo volverá sobre esta idea con el interés compuesto.
 
@@ -73,7 +78,8 @@ Hay tres ideas que conviene no mezclar:
 2. **Esperar**: el valor de lo comprado puede subir, bajar o quedarse igual durante un tiempo.
 3. **Asumir el resultado**: si el negocio va bien, ganas; si va mal, puedes perder. No hay garantía.
 
-Ejemplo inventado: Luis compra por 500 € una pequeña parte de una empresa ficticia que fabrica muebles. Si la empresa vende más muebles y gana más dinero cada año, la parte de Luis probablemente valdrá más que esos 500 €. Si la empresa pierde clientes y deja de ganar dinero, la parte de Luis puede valer menos, o incluso nada.
+!!! example "Ejemplo"
+    Luis compra por 500 € una pequeña parte de una empresa ficticia que fabrica muebles. Si la empresa vende más muebles y gana más dinero cada año, la parte de Luis probablemente valdrá más que esos 500 €. Si la empresa pierde clientes y deja de ganar dinero, la parte de Luis puede valer menos, o incluso nada.
 
 ### 4. Qué es una acción
 
@@ -97,7 +103,8 @@ Ser socio da derechos, pero también implica compartir lo bueno y lo malo:
 - **Votar.** En las decisiones importantes de la empresa, cada acción suele contar como un voto. Quien tiene el 1 % tiene una voz pequeña; quien tiene el 50 % decide mucho más.
 - **Ser el último en cobrar si algo va mal.** Si una empresa quiebra, primero se paga a trabajadores, proveedores y prestamistas. A los socios les llega lo que quede, si queda algo.
 
-Ejemplo inventado con la panadería anterior: la Panadería Trigo Dorado gana 20.000 € en un año y decide repartirlos entre sus dueños. Quien tiene el 1 % recibiría 200 € si el reparto es proporcional. Si en lugar de ganar pierde dinero, la parte de ese socio también pierde valor.
+!!! example "Ejemplo"
+    la Panadería Trigo Dorado gana 20.000 € en un año y decide repartirlos entre sus dueños. Quien tiene el 1 % recibiría 200 € si el reparto es proporcional. Si en lugar de ganar pierde dinero, la parte de ese socio también pierde valor.
 
 **Dividendo** es la parte de los beneficios que una empresa reparte entre sus socios en dinero. Es un posible resultado de ser socio, no una obligación: una empresa puede guardar los beneficios para crecer en lugar de repartirlos, y en un mal año puede no haber nada que repartir.
 
@@ -121,7 +128,8 @@ Cada acción tiene en cada momento un **precio**: lo que otro comprador está di
 
 **Valor** es otra cosa: es lo que la empresa vale según lo que es capaz de ganar y de lo que posee. El precio es una opinión del mercado en un momento dado; el valor depende del negocio en sí. Confundir ambos es uno de los errores más caros del principiante, y la diferencia entre precio y valor se irá puliendo en los capítulos siguientes.
 
-Ejemplo inventado: la Panadería Trigo Dorado vale lo mismo los lunes que los martes, pero si hay muchos compradores queriendo sus acciones el martes, su precio sube ese día aunque el negocio no haya cambiado entre un día y otro.
+!!! example "Ejemplo"
+    la Panadería Trigo Dorado vale lo mismo los lunes que los martes, pero si hay muchos compradores queriendo sus acciones el martes, su precio sube ese día aunque el negocio no haya cambiado entre un día y otro.
 
 ### 7. Invertir frente a especular
 
@@ -134,7 +142,8 @@ Invertir y especular pueden parecer iguales desde fuera: en ambos casos alguien 
 - **Base de la decisión.** El inversor estudia la empresa: qué vende, cuánto gana y si puede seguir ganando. El especulador se apoya sobre todo en el movimiento del precio.
 - **Reacción ante una bajada.** Si el negocio sigue siendo bueno, al inversor una bajada de precio le preocupa menos. Al especulador, una bajada es justo lo contrario de lo que buscaba.
 
-Ejemplo inventado: dos personas compran acciones de la misma empresa ficticia. Una lleva años estudiando su negocio y piensa mantenerlas mientras la empresa siga ganando dinero. La otra las compra porque ha subido mucho esta semana y espera venderlas la semana que viene. Mismo papel, dos actividades distintas.
+!!! example "Ejemplo"
+    dos personas compran acciones de la misma empresa ficticia. Una lleva años estudiando su negocio y piensa mantenerlas mientras la empresa siga ganando dinero. La otra las compra porque ha subido mucho esta semana y espera venderlas la semana que viene. Mismo papel, dos actividades distintas.
 
 Especular no es sinónimo de ilegal ni de inmoral. Es una actividad de alto riesgo que exige conocimientos, rapidez y nervios. La advertencia para el principiante es otra: no confundir la especulación con la inversión. Quien compra creyendo que invierte, pero en realidad especula, suele tomar malas decisiones en los momentos de bajada.
 
@@ -144,7 +153,8 @@ Comprar “porque ha subido mucho y va a seguir subiendo”, sin saber qué se e
 
 **Rentabilidad** es la ganancia o la pérdida obtenida, expresada en porcentaje sobre el dinero invertido durante un periodo.
 
-Ejemplo inventado: compras por 200 € y, al cabo de un año, tu parte vale 220 €. Has ganado 20 €, que sobre 200 € es una rentabilidad del 10 % en ese año. Si en lugar de 220 € vale 180 €, la rentabilidad es del −10 %.
+!!! example "Ejemplo"
+    compras por 200 € y, al cabo de un año, tu parte vale 220 €. Has ganado 20 €, que sobre 200 € es una rentabilidad del 10 % en ese año. Si en lugar de 220 € vale 180 €, la rentabilidad es del −10 %.
 
 La rentabilidad puede venir de dos sitios: de que el precio de tus acciones suba, o de que la empresa te pague dividendos mientras tanto. Sumando ambas cosas se obtiene el resultado total del periodo.
 
@@ -154,7 +164,8 @@ La rentabilidad puede venir de dos sitios: de que el precio de tus acciones suba
 
 En el interés compuesto no solo gana lo que aportaste al principio. Gana también lo que ya habías ganado antes, porque ese dinero ya forma parte de tu capital.
 
-Ejemplo numérico inventado, con cantidades redondas: imagina que apartas 100 € al mes durante 40 años. Sin ningún rendimiento, al final habrías aportado 100 × 480 = 48.000 €.
+!!! example "Ejemplo"
+    imagina que apartas 100 € al mes durante 40 años. Sin ningún rendimiento, al final habrías aportado 100 × 480 = 48.000 €.
 
 Si además ese ahorro creciera de forma constante a un ritmo anual del 10 % —una hipótesis de cálculo, no una promesa—, el resultado aproximado sería:
 
@@ -184,13 +195,14 @@ El riesgo no se elimina del todo; se asume de forma consciente. Y se gestiona co
 
 ## El ejemplo del curso
 
-La lección no se apoya en una empresa cotizada concreta como caso de estudio. Su ejemplo central es práctico y personal: el propio ahorro mensual de cada alumno.
+!!! example "El caso de la lección"
+    La lección no se apoya en una empresa cotizada concreta como caso de estudio. Su ejemplo central es práctico y personal: el propio ahorro mensual de cada alumno.
 
-La propuesta es parar un momento, calcular cuánto dinero se puede apartar cada mes de verdad —no en teoría— y ver qué pasaría con esa cantidad si creciera durante 10, 20 o 40 años a ritmos anuales del 8 %, del 10 %, del 12 % y del 15 %.
+    La propuesta es parar un momento, calcular cuánto dinero se puede apartar cada mes de verdad —no en teoría— y ver qué pasaría con esa cantidad si creciera durante 10, 20 o 40 años a ritmos anuales del 8 %, del 10 %, del 12 % y del 15 %.
 
-El caso enseña dos cosas. La primera, que la constancia pesa más que la cantidad inicial: una aportación mensual modesta y sostenida se convierte en una cifra grande gracias al interés compuesto. La segunda, que pequeños incrementos en la rentabilidad anual producen diferencias enormes cuando el plazo es largo.
+    El caso enseña dos cosas. La primera, que la constancia pesa más que la cantidad inicial: una aportación mensual modesta y sostenida se convierte en una cifra grande gracias al interés compuesto. La segunda, que pequeños incrementos en la rentabilidad anual producen diferencias enormes cuando el plazo es largo.
 
-El marco conceptual que acompaña a ese ejercicio es el del socio: quien compra acciones no compra una apuesta sobre un precio, compra una parte de un negocio. De ahí sale la diferencia entre invertir y especular que recorre toda la lección: el inversor estudia el negocio y piensa en años; el especulador persigue el movimiento del precio en plazos cortos.
+    El marco conceptual que acompaña a ese ejercicio es el del socio: quien compra acciones no compra una apuesta sobre un precio, compra una parte de un negocio. De ahí sale la diferencia entre invertir y especular que recorre toda la lección: el inversor estudia el negocio y piensa en años; el especulador persigue el movimiento del precio en plazos cortos.
 
 ## Errores típicos de principiante
 

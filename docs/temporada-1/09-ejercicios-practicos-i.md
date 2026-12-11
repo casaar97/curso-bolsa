@@ -18,8 +18,11 @@
 - Prerrequisito: [ROE](05-indicadores-de-calidad.md) — Beneficio neto dividido entre el patrimonio neto; rentabilidad sobre los fondos de los accionistas.
 - Prerrequisito: [balance de situación](06-exploradores-del-balance.md) — Foto en una fecha de lo que la empresa tiene, debe y ha puesto de sus accionistas.
 - Prerrequisito: [conversión en efectivo del beneficio](07-flujos-de-efectivo.md) — Flujo de caja operativo dividido entre el beneficio neto; parte del beneficio que llega como caja operativa.
-- Este concepto se explica aquí por primera vez: falta eliminatoria.
-- Este concepto se explica aquí por primera vez: nota de corte.
+
+Estos conceptos se explican aquí por primera vez:
+
+- falta eliminatoria
+- nota de corte
 
 Este capítulo no añade teoría nueva. Es una clase de práctica: el mismo orden del capítulo 8, dos empresas reales y la hoja de cálculo ya rellenada en clase para poder comparar tu trabajo con el criterio aplicado allí.
 
