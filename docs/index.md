@@ -17,7 +17,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 
 - [x] [1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md)
 - [x] [2. Empezar a ver](temporada-1/02-empezar-a-ver.md)
-- [ ] 3. El lenguaje del beneficio
+- [x] [3. El lenguaje del beneficio](temporada-1/03-el-lenguaje-del-beneficio.md)
 - [ ] 4. Midiendo las estimaciones
 - [ ] 5. Indicadores de calidad
 - [ ] 6. Exploradores del balance
