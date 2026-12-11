@@ -1,6 +1,6 @@
 # T1 · Capítulo 7: El mapa del tesoro V: Los estados de flujo de efectivo
 
-> Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-7-el-mapa-del-tesoro-v-los-estados-de-flujo-de-efectivo) · [Vídeo](no localizado)
+> Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-7-el-mapa-del-tesoro-v-los-estados-de-flujo-de-efectivo) · Vídeo: no localizado
 
 ## Qué vas a aprender
 

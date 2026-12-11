@@ -1,6 +1,5 @@
 site_name: Curso de bolsa — El origen del inversor
 site_description: Apuntes desde cero del curso El origen del inversor (Capital Faktory Research), organizados por temporadas.
-lang: es
 theme:
   name: material
   language: es

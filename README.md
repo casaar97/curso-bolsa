@@ -10,5 +10,11 @@ Apuntes personales desde cero del curso gratuito
   [`BRIEF-AGENTES.md`](BRIEF-AGENTES.md). El coordinador fusiona el
   glosario general y marca el progreso en `docs/index.md`.
 
+Estado: Temporadas 1–3 completas (26 capítulos, 182 términos en el glosario
+general). Temporada 4 (masterclasses de invitados) y Temporada 5 (caso
+Hermès) quedan fuera de esta fase.
+
 Contenido de estudio original con explicaciones propias. Los conceptos y
 enlaces de las clases pertenecen a sus autores; aquí solo hay apuntes de estudio.
+Donde el curso simplifica hasta inducir a error, la explicación del curso se
+queda intacta y la precisión va en un callout marcado «Corrección sobre el curso».

@@ -1,6 +1,6 @@
 # T1 · Capítulo 8: El mapa del tesoro: La checklist completa de evaluación preliminar
 
-> Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-8-el-mapa-del-tesoro-la-checklist-completa-de-evaluacin-preliminar) · [Vídeo](no localizado)
+> Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-8-el-mapa-del-tesoro-la-checklist-completa-de-evaluacin-preliminar) · Vídeo: no localizado
 
 ## Qué vas a aprender
 

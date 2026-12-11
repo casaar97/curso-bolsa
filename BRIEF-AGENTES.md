@@ -33,7 +33,7 @@ Eres un subagente. Te asignan UNA lección. Escribes UN fichero. Nada más.
 ```markdown
 # T<N> · Capítulo <n>: <Título>
 
-> Temporada <N> — <Nombre de la temporada> · Fuente: [página del capítulo](<url>) · [Vídeo](<url youtube o "no localizado">)
+> Temporada <N> — <Nombre de la temporada> · Fuente: [página del capítulo](<url>) · Vídeo: <url youtube o "no localizado">
 
 <div class="video-embed">
 <iframe src="https://www.youtube.com/embed/<ID-del-video>" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
