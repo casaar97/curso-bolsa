@@ -23,7 +23,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 - [x] [6. Exploradores del balance](temporada-1/06-exploradores-del-balance.md)
 - [x] [7. Flujos de efectivo](temporada-1/07-flujos-de-efectivo.md)
 - [x] [8. La checklist de filtrado](temporada-1/08-la-checklist-de-filtrado.md)
-- [ ] 9. Ejercicios prácticos I
+- [x] [9. Ejercicios prácticos I](temporada-1/09-ejercicios-practicos-i.md)
 - [ ] 10. Ejercicios prácticos II
 
 ### Temporada 2 — El arte del análisis
