@@ -49,7 +49,7 @@ Convertir el análisis en una tesis con proyecciones y valoración.
 
 - [1. Estructura de una tesis de inversión](temporada-3/01-estructura-de-una-tesis.md)
 - [2. Modelización de empresas I](temporada-3/02-modelizacion-i.md)
-- 3. Modelización de empresas II
+- [3. Modelización de empresas II](temporada-3/03-modelizacion-ii.md)
 - 4. Modelización de empresas III
 - 5. Modelización de empresas IV
 - 6. Valoración por descuento de flujos de caja (DFC)
