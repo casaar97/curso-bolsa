@@ -58,6 +58,9 @@ Las flechas que atan el modelo, en orden de lectura, son estas:
 6. **Flujos → caja del balance.** La variación neta de caja (operaciones más inversión más financiación) se suma a la caja inicial y ese saldo final es la caja del balance, y la caja inicial del año siguiente.
 7. **Dividendos y acciones → financiación y → patrimonio.** El dividendo pagado sale por financiación y resta patrimonio en la misma hoja. Es el mismo dinero visto desde dos estados, no un gasto dos veces.
 
+!!! warning "Corrección sobre el curso"
+    Usar la caja del año anterior para el ingreso por intereses es la simplificación de la clase para romper el bucle sin cálculo circular. En un modelo completo, el interés se calcularía iterando sobre la caja del propio año (Excel lo permite con el cálculo circular activado) o sobre saldos medios de caja y deuda, y el resultado cambia un poco cuando la caja crece mucho dentro del año. Quédate con la idea del curso —el bucle existe y hay que romperlo de forma explícita—, pero no tomes la caja anterior como la única manera correcta de hacerlo.
+
 !!! example "Ejemplo"
     Una empresa ficticia cambia en su hoja el supuesto de días de cobro. Suben las cuentas por cobrar en el balance, sube el cambio del circulante, baja el flujo de operaciones y baja la caja final del balance. Nadie ha tocado la caja a mano: ha llegado sola por la cadena de fórmulas.
 

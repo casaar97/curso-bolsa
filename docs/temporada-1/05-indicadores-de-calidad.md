@@ -125,10 +125,8 @@ El **ROCE** (*return on capital employed*) parece lo mismo que el ROIC y no lo e
 - ROCE = EBIT ÷ capital empleado.
 
 !!! example "Ejemplo"
-    
-
-- Capital empleado = 500.000 + 700.000 = 1.200.000 €.
-- ROCE = 120.000 ÷ 1.200.000 = 10 %.
+    - Capital empleado = 500.000 + 700.000 = 1.200.000 €.
+    - ROCE = 120.000 ÷ 1.200.000 = 10 %.
 
 Dos decisiones de construcción explican la diferencia con el ROIC:
 

@@ -63,14 +63,12 @@ Sirve como orientación inicial para tres preguntas:
 La plataforma que uses puede mostrar la previsión como media o mediana de los analistas. La diferencia práctica para ti es pequeña al principio: lo importante es el orden de magnitud, el ritmo de crecimiento y si los analistas se parecen entre sí o están muy separados.
 
 !!! example "Ejemplo"
-    
-
-| Concepto | Año pasado real | Próximo año estimado | Segundo año estimado |
-|---|---:|---:|---:|
-| Ventas | 1.000.000 € | 1.080.000 € | 1.166.400 € |
-| EBIT | 120.000 € | 140.400 € | 151.632 € |
-| Beneficio neto | 75.000 € | 90.000 € | 102.000 € |
-| BPA diluido | 1,25 € | 1,50 € | 1,70 € |
+    | Concepto | Año pasado real | Próximo año estimado | Segundo año estimado |
+    |---|---:|---:|---:|
+    | Ventas | 1.000.000 € | 1.080.000 € | 1.166.400 € |
+    | EBIT | 120.000 € | 140.400 € | 151.632 € |
+    | Beneficio neto | 75.000 € | 90.000 € | 102.000 € |
+    | BPA diluido | 1,25 € | 1,50 € | 1,70 € |
 
 En este ejemplo inventado el consenso espera ventas creciendo un 8 % anual, EBIT creciendo más que las ventas el primer año porque el margen operativo pasaría del 12 % al 13 %, y BPA diluido creciendo un 20 % y luego un 13 %. Antes de creerte esas cifras, el capítulo 3 te obliga a preguntar: ¿esa mejora de margen ha ocurrido alguna vez en esta empresa, o los analistas están suponiendo una eficiencia que nunca se ha visto?
 
@@ -127,15 +125,16 @@ El PER mira el negocio desde el accionista: beneficio neto ya descontados intere
 
 La **capitalización bursátil** es lo que valen juntas todas las acciones: precio por acción multiplicado por el número de acciones. El **valor de empresa (EV)** suma a esa capitalización la deuda neta, es decir, la deuda financiera menos la caja disponible. Dicho de forma sencilla: lo que costaría hacerse cargo de toda la empresa, acciones y deuda incluidas, en lugar de comprar solo la parte de los accionistas.
 
-!!! example "Ejemplo"
-    
+!!! warning "Corrección sobre el curso"
+    La fórmula de esta clase es la versión corta para empezar: capitalización más deuda neta. La fórmula completa suma también los intereses minoritarios y los pasivos por arrendamiento —que verás en el capítulo 6— y resta participaciones en otras empresas cuando existen. Úsala completa en cuanto la empresa tenga esas partidas: si no, el EV/EBIT de empresas con muchos alquileres o con minoritarios importantes sale infravalorado.
 
-- Acciones actuales: 50.000.
-- Capitalización bursátil: 18,75 € × 50.000 = 937.500 €.
-- Deuda financiera inventada menos caja inventada: 250.000 € de deuda neta.
-- Valor de empresa: 937.500 € + 250.000 € = 1.187.500 €.
-- EBIT: 120.000 €.
-- EV/EBIT: 1.187.500 / 120.000 ≈ 9,9.
+!!! example "Ejemplo"
+    - Acciones actuales: 50.000.
+    - Capitalización bursátil: 18,75 € × 50.000 = 937.500 €.
+    - Deuda financiera inventada menos caja inventada: 250.000 € de deuda neta.
+    - Valor de empresa: 937.500 € + 250.000 € = 1.187.500 €.
+    - EBIT: 120.000 €.
+    - EV/EBIT: 1.187.500 / 120.000 ≈ 9,9.
 
 El **EV/EBIT** es el valor de empresa dividido entre el EBIT: las veces el beneficio operativo que pagas por el negocio entero. Al usar el EBIT, que está antes de intereses e impuestos, el numerador y el denominador hablan de lo mismo: todos los que aportan financiación, prestamistas y accionistas, frente al beneficio del negocio antes de pagarles a ellos.
 

@@ -91,12 +91,10 @@ Cinco minutos no dan un veredicto sobre el valor de una empresa. Dan tres result
 **Beneficio por acción (BPA)** es, en su forma más simple, el beneficio total de la empresa dividido entre el número de acciones. Como ser socio depende de tus acciones, el BPA interesa porque mira el beneficio desde el punto de vista de cada acción. Algunas plataformas muestran también una versión «diluida», que ajusta ese cálculo por posibles acciones futuras. Para este capítulo basta con seguir la dirección de la serie que muestre la plataforma, sin mezclar versiones distintas en la misma comparación.
 
 !!! example "Ejemplo"
-    
-
-- Ventas: 1.000.000 €.
-- Coste de fabricar y vender esos muebles: 600.000 €.
-- Gastos de funcionamiento (local, empleados, transporte): 280.000 €.
-- Beneficio operativo: 1.000.000 − 600.000 − 280.000 = 120.000 €.
+    - Ventas: 1.000.000 €.
+    - Coste de fabricar y vender esos muebles: 600.000 €.
+    - Gastos de funcionamiento (local, empleados, transporte): 280.000 €.
+    - Beneficio operativo: 1.000.000 − 600.000 − 280.000 = 120.000 €.
 
 Si además el beneficio total fuera 100.000 € y hubiera 50.000 acciones, el BPA sería 100.000 / 50.000 = 2 € por acción.
 

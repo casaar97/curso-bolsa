@@ -10,6 +10,11 @@ Eres un subagente. Te asignan UNA lección. Escribes UN fichero. Nada más.
   existen tal cual. Solo propones términos NUEVOS en tu respuesta final.
 - Lee el capítulo anterior si ya existe en disco, solo para enlazar bien
   (qué conceptos vienen de antes). No lo edites.
+- Correcciones sobre el curso: si el curso simplifica algo hasta inducir a
+  error, NO reescribas su explicación. Deja el texto del curso y añade junto
+  al pasaje un callout `!!! warning "Corrección sobre el curso"` (texto por
+  mayúscula) que diga qué simplifica y cuál es la forma completa. Avísalo en
+  tu respuesta final.
 - Redacción original en español claro para un principiante absoluto.
   Explica los hechos y conceptos del curso con tus palabras. NO copies
   transcripciones, apuntes ni textos del curso ni de terceros.
@@ -117,6 +122,8 @@ mínimo equivalente (calcular/filtrar algo a mano). Di cuál caso es.
   Nunca inventes un ID.
 - Enlaces internos: desde `temporada-1/`, un capítulo de la misma temporada es
   `NN-fichero.md`; de otra temporada es `../temporada-2/NN-fichero.md`.
+- Todo el contenido de un callout va indentado 4 espacios, también si es una
+  lista o una tabla. Una línea en blanco tras el título rompe el callout.
 - Extensión orientativa: 250-450 líneas. Denso pero legible. Sin relleno.
 - Al terminar responde SOLO con esto (máx. 200 palabras):
   1. Fichero escrito.
