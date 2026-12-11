@@ -34,7 +34,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 
 - [1. Trazar la historia](temporada-2/01-trazar-la-historia.md)
-- 2. Anatomía de un informe anual I
+- [2. Anatomía de un informe anual I](temporada-2/02-anatomia-informe-anual-i.md)
 - 3. Anatomía de un informe anual II
 - 4. Anatomía de un informe anual III
 - 5. Anatomía de un informe anual IV
