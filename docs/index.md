@@ -37,7 +37,7 @@ Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 - [2. Anatomía de un informe anual I](temporada-2/02-anatomia-informe-anual-i.md)
 - [3. Anatomía de un informe anual II](temporada-2/03-anatomia-informe-anual-ii.md)
 - [4. Anatomía de un informe anual III](temporada-2/04-anatomia-informe-anual-iii.md)
-- 5. Anatomía de un informe anual IV
+- [5. Anatomía de un informe anual IV](temporada-2/05-anatomia-informe-anual-iv.md)
 - 6. Las voces del poder I
 - 7. Las voces del poder II
 - 8. Las voces del poder III
