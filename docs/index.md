@@ -33,7 +33,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 
 Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 
-- [ ] 1. Trazar la historia
+- [x] [1. Trazar la historia](temporada-2/01-trazar-la-historia.md)
 - [ ] 2. Anatomía de un informe anual I
 - [ ] 3. Anatomía de un informe anual II
 - [ ] 4. Anatomía de un informe anual III
