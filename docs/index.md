@@ -15,7 +15,7 @@ el [glosario general](glosario.md), que dice en qué capítulo se explica cada t
 
 Aprender a filtrar empresas con criterio antes de valorar nada.
 
-- [ ] 1. El origen del inversor
+- [x] [1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md)
 - [ ] 2. Empezar a ver
 - [ ] 3. El lenguaje del beneficio
 - [ ] 4. Midiendo las estimaciones
