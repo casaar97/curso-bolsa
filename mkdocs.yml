@@ -4,12 +4,46 @@ lang: es
 theme:
   name: material
   language: es
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    # Sistema: sigue la preferencia del navegador al entrar
+    - media: "(prefers-color-scheme)"
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-auto
+        name: Sistema
+    # Claro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Modo claro
+    # Oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Modo oscuro
   features:
     - navigation.tabs
     - navigation.sections
+    - navigation.top
+    - search.suggest
     - content.code.copy
+extra_css:
+  - stylesheets/extra.css
 markdown_extensions:
   - tables
+  - admonition
   - pymdownx.details
   - pymdownx.superfences
 nav:

@@ -1,0 +1,104 @@
+/* Curso de bolsa — retoques visuales sobre Material for MkDocs */
+
+.md-typeset {
+  line-height: 1.75;
+}
+
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.82em;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 700;
+}
+
+.md-typeset table:not([class]) tr:hover {
+  background-color: var(--md-accent-fg-color--transparent);
+}
+
+/* La línea "Temporada X · Capítulo N · Fuente…" de cada capítulo */
+.md-typeset blockquote {
+  border-left: 0.25rem solid var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.6rem 1rem;
+}
+
+/* Callouts de ejemplo, estilo Notion: fondo ámbar suave y esquinas redondeadas */
+.md-typeset .admonition {
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+
+.md-typeset .admonition.example {
+  border-color: #f59e0b;
+  background-color: rgb(245 158 11 / 0.08);
+}
+
+.md-typeset .admonition.example > .admonition-title {
+  color: #b45309;
+  font-weight: 700;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.example > .admonition-title {
+  color: #fbbf24;
+}
+
+/* Casillas del índice de progreso */
+.md-typeset .task-list-item input[type="checkbox"] {
+  accent-color: var(--md-primary-fg-color);
+}
+
+/* Hero de la página inicial */
+.hero {
+  background: linear-gradient(120deg, var(--md-primary-fg-color) 0%, #334155 70%, #92400e 130%);
+  color: #fff;
+  border-radius: 1rem;
+  padding: 2.2rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  color: #fff;
+  margin: 0 0 0.6rem;
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 0 0 1.4rem;
+  max-width: 36rem;
+  opacity: 0.92;
+}
+
+.hero .hero-actions a {
+  display: inline-block;
+  background: #f59e0b;
+  color: #1c1917;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 0.5rem;
+  margin-right: 0.6rem;
+}
+
+.hero .hero-actions a.secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+}

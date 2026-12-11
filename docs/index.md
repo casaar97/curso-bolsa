@@ -1,8 +1,11 @@
-# Curso de bolsa — El origen del inversor
-
-Apuntes personales, explicados desde cero, del curso gratuito
-[El origen del inversor](https://www.capitalfaktoryresearch.com/el-origen-del-inversor)
-de Capital Faktory Research (YouTube: The Vanguard Research).
+<div class="hero" markdown="0">
+<h1>Curso de bolsa — El origen del inversor</h1>
+<p>Apuntes personales, explicados desde cero, del curso gratuito de Capital Faktory Research (YouTube: The Vanguard Research). Capítulos por temporadas, con tarea práctica, autoevaluación y un glosario que crece con cada lección.</p>
+<div class="hero-actions">
+<a href="#temporada-1-fundamentos-del-analista">Empezar por la Temporada 1</a>
+<a class="secondary" href="glosario/">Glosario general</a>
+</div>
+</div>
 
 La idea no es resumir por encima: cada capítulo se estudia como si empezaras
 sin saber nada de bolsa, con un ejemplo numérico sencillo, tarea práctica y
