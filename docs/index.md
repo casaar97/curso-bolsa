@@ -1,0 +1,60 @@
+# Curso de bolsa — El origen del inversor
+
+Apuntes personales, explicados desde cero, del curso gratuito
+[El origen del inversor](https://www.capitalfaktoryresearch.com/el-origen-del-inversor)
+de Capital Faktory Research (YouTube: The Vanguard Research).
+
+La idea no es resumir por encima: cada capítulo se estudia como si empezaras
+sin saber nada de bolsa, con un ejemplo numérico sencillo, tarea práctica y
+autoevaluación. Los conceptos se enlazan entre capítulos y van alimentando
+el [glosario general](glosario.md), que dice en qué capítulo se explica cada término.
+
+## Ruta de estudio
+
+### Temporada 1 — Fundamentos del analista
+
+Aprender a filtrar empresas con criterio antes de valorar nada.
+
+- [ ] 1. El origen del inversor
+- [ ] 2. Empezar a ver
+- [ ] 3. El lenguaje del beneficio
+- [ ] 4. Midiendo las estimaciones
+- [ ] 5. Indicadores de calidad
+- [ ] 6. Exploradores del balance
+- [ ] 7. Flujos de efectivo
+- [ ] 8. La checklist de filtrado
+- [ ] 9. Ejercicios prácticos I
+- [ ] 10. Ejercicios prácticos II
+
+### Temporada 2 — El arte del análisis
+
+Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
+
+- [ ] 1. Trazar la historia
+- [ ] 2. Anatomía de un informe anual I
+- [ ] 3. Anatomía de un informe anual II
+- [ ] 4. Anatomía de un informe anual III
+- [ ] 5. Anatomía de un informe anual IV
+- [ ] 6. Las voces del poder I
+- [ ] 7. Las voces del poder II
+- [ ] 8. Las voces del poder III
+- [ ] 9. Informe anual europeo
+
+### Temporada 3 — La tesis de inversión
+
+Convertir el análisis en una tesis con proyecciones y valoración.
+
+- [ ] 1. Estructura de una tesis de inversión
+- [ ] 2. Modelización de empresas I
+- [ ] 3. Modelización de empresas II
+- [ ] 4. Modelización de empresas III
+- [ ] 5. Modelización de empresas IV
+- [ ] 6. Valoración por descuento de flujos de caja (DFC)
+- [ ] 7. Valoración por retornos sobre el capital
+
+### Fuera de esta primera fase
+
+- Temporada 4 — Masterclasses de invitados (dividendos, cartera permanente, bitcoin, opciones…).
+- Temporada 5 — Formación permanente: estudio completo de Hermès en 14 clases.
+
+Se añadirán cuando la base de T1–T3 esté asentada.

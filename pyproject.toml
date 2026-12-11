@@ -1,0 +1,6 @@
+[project]
+name = "curso-bolsa"
+version = "0.1.0"
+description = "Apuntes desde cero del curso El origen del inversor (Capital Faktory Research)"
+requires-python = ">=3.11"
+dependencies = ["mkdocs-material>=9.5"]
