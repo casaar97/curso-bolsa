@@ -2,6 +2,10 @@
 
 > Temporada 2 — El arte del análisis · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/temporada-2-capitulo1-curso-avanzado-de-anlisis-y-valoracin-de-empresas-desde-cero) · [Vídeo](https://www.youtube.com/watch?v=bpHEFSw70lM)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/bpHEFSw70lM" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Pasar del filtro breve de la temporada 1 al análisis profundo, solo con empresas que ya han pasado la checklist.

@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/capitulo2-empezar-a-ver) · [Vídeo](https://www.youtube.com/watch?v=4NEq2Sa7oxM)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/4NEq2Sa7oxM" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Explicar en un párrafo qué vende una empresa, a quién se lo vende y cómo cobra.

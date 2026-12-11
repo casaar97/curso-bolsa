@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/capitulo-5-decodificando-los-indicators-d-calidad) · [Vídeo](https://www.youtube.com/watch?v=uwosVp6o0H8)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/uwosVp6o0H8" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Medir la rentabilidad que una empresa obtiene sobre el dinero de sus accionistas con el ROE, y sobre todo el capital que usa con el ROIC y el ROCE.

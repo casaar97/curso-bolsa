@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/capitulo3-lenguaje-del-beneficio) · [Vídeo](https://www.youtube.com/watch?v=IMK8Kp1IHYo)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/IMK8Kp1IHYo" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Leer la cuenta de resultados de arriba abajo, escalón a escalón, sin perderte en la jerga.

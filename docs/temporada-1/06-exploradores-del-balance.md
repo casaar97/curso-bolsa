@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-6-el-mapa-del-tesoro-iv-exploradores-del-balance) · [Vídeo](https://www.youtube.com/watch?v=YPZhHbmxuj0)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/YPZhHbmxuj0" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Leer el balance de situación desde cero: qué hay a la izquierda (activo), qué hay a la derecha (pasivo y patrimonio neto) y por qué ambos lados suman lo mismo.

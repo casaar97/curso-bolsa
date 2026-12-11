@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/capitulo-4-midiendo-las-estimaciones) · [Vídeo](https://www.youtube.com/watch?v=j_nMO8NK2d8)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/j_nMO8NK2d8" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Leer el consenso de analistas como una brújula: qué se espera de ventas, EBIT, beneficio neto y BPA en los próximos años.

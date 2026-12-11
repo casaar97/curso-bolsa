@@ -30,6 +30,10 @@ Eres un subagente. Te asignan UNA lección. Escribes UN fichero. Nada más.
 
 > Temporada <N> — <Nombre de la temporada> · Fuente: [página del capítulo](<url>) · [Vídeo](<url youtube o "no localizado">)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/<ID-del-video>" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - (3-5 viñetas, en lenguaje llano)
@@ -108,6 +112,9 @@ mínimo equivalente (calcular/filtrar algo a mano). Di cuál caso es.
 - Material descargable del curso: <enlaces si la página los trae, o "ninguno">
 ```
 
+- Vídeo: tras la línea de cabecera va el reproductor embevido de la plantilla
+  con el ID del vídeo localizado. Si no lo localizas, omite el bloque entero.
+  Nunca inventes un ID.
 - Enlaces internos: desde `temporada-1/`, un capítulo de la misma temporada es
   `NN-fichero.md`; de otra temporada es `../temporada-2/NN-fichero.md`.
 - Extensión orientativa: 250-450 líneas. Denso pero legible. Sin relleno.

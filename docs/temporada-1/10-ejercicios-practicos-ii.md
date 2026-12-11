@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-10-ejercicios-prcticos-ii-curso-avanzado-de-anlisis-y-valoracin-de-empresas-desde-cero) · [Vídeo](https://www.youtube.com/watch?v=SBx09qf4fJw)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/SBx09qf4fJw" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Repetir el examen completo de la checklist sobre dos empresas nuevas y ligadas a los viajes.

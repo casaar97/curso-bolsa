@@ -2,6 +2,10 @@
 
 > Temporada 1 — Fundamentos del analista · Fuente: [página del capítulo](https://www.capitalfaktoryresearch.com/el-origen-del-inversor/captulo-9-ejercicios-prcticos-i) · [Vídeo](https://www.youtube.com/watch?v=yjMYdz-clTM)
 
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/yjMYdz-clTM" title="Vídeo de la lección en YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## Qué vas a aprender
 
 - Aplicar la checklist completa, en el mismo orden, a dos empresas reales sin saltarte bloques.
