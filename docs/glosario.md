@@ -13,12 +13,21 @@ nuevos y el coordinador los fusiona aquí al terminar el capítulo.
 | Inversión | Entregar dinero hoy a cambio de algo —por ejemplo, acciones— esperando un beneficio futuro sin garantía. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
 | Capacidad de ahorro mensual | Cantidad real y constante que se puede apartar cada mes tras los gastos normales. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
 | Acción | Parte pequeña y proporcional de la propiedad de una empresa. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
-| Socio | Dueño parcial de una empresa en proporción a sus acciones. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
+| Socio | Dueño parcial de una empresa en proporción a sus acciones. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) |
 | Bolsa | Mercado donde se compran y venden las acciones de empresas cotizadas. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
-| Precio | Cantidad a la que se negocia una acción en un momento dado. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
-| Valor | Lo que vale una empresa según lo que gana y lo que posee. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
+| Precio | Cantidad a la que se negocia una acción en un momento dado. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) |
+| Valor | Lo que vale una empresa según lo que gana y lo que posee. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) |
 | Especulación | Comprar esperando vender más caro en un plazo corto, sin estudiar el negocio. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
 | Rentabilidad | Ganancia o pérdida en porcentaje sobre lo invertido en un periodo. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
-| Interés compuesto | Crecimiento en el que las ganancias se suman al capital y vuelven a generar ganancias. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
+| Interés compuesto | Crecimiento en el que las ganancias se suman al capital y vuelven a generar ganancias. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) |
 | Dividendo | Parte de los beneficios que una empresa reparte entre sus socios. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
 | Riesgo | Posibilidad de obtener un resultado distinto del esperado, incluida la pérdida. | [T1 · 1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md) | — |
+| Modelo de negocio | Forma en que una empresa consigue que alguien le pague: qué ofrece, a quién, cómo cobra y por qué le eligen a ella. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Investor Relations | Sección oficial de la web de una empresa con información para accionistas y futuros inversores. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Ventas | Dinero que una empresa obtiene por vender sus productos o servicios en un periodo. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Beneficio operativo | Ganancia de la actividad principal tras costes y gastos de funcionamiento, antes de intereses e impuestos. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Margen operativo | Beneficio operativo dividido entre las ventas, en porcentaje. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Beneficio por acción (BPA) | Beneficio total de la empresa dividido entre el número de acciones. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| KPI | Indicador clave y medible que muestra cómo va una parte importante del negocio. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Círculo de competencia | Negocios que una persona entiende lo bastante bien para analizarlos con confianza. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
+| Primer examen preliminar | Primera revisión breve para decidir si una empresa merece un estudio más profundo. | [T1 · 2. Empezar a ver](temporada-1/02-empezar-a-ver.md) | — |
