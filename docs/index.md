@@ -51,7 +51,7 @@ Convertir el análisis en una tesis con proyecciones y valoración.
 - [2. Modelización de empresas I](temporada-3/02-modelizacion-i.md)
 - [3. Modelización de empresas II](temporada-3/03-modelizacion-ii.md)
 - [4. Modelización de empresas III](temporada-3/04-modelizacion-iii.md)
-- 5. Modelización de empresas IV
+- [5. Modelización de empresas IV](temporada-3/05-modelizacion-iv.md)
 - 6. Valoración por descuento de flujos de caja (DFC)
 - 7. Valoración por retornos sobre el capital
 
