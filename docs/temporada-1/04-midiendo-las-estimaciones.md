@@ -144,7 +144,7 @@ El PER y el EV/EBIT parten del beneficio contable. El **flujo de caja libre** pa
 El **Price/Free Cash Flow** compara lo que pagas con esa caja anual. Puede expresarse como capitalización bursátil dividida entre el flujo de caja libre total, o como precio por acción dividido entre flujo de caja libre por acción; el resultado es el mismo si se usan las mismas acciones en ambos lados.
 
 !!! example "Ejemplo"
-    si la caja operativa fuera de 100.000 € y la inversión necesaria en activos fuera de 40.000 €, el flujo de caja libre sería de 60.000 €. Con una capitalización de 937.500 €:
+    Si la caja operativa fuera de 100.000 € y la inversión necesaria en activos fuera de 40.000 €, el flujo de caja libre sería de 60.000 €. Con una capitalización de 937.500 €:
 
 - Price/Free Cash Flow = 937.500 / 60.000 ≈ 15,6.
 
@@ -157,7 +157,7 @@ Su debilidad también es visible: un solo año puede ser anómalo si la inversi�
 El **Dividend Yield** es el dividendo por acción dividido entre el precio de la acción, en porcentaje. Responde a una pregunta muy concreta: por cada 100 € que pago por la acción, ¿cuánto dividendo anual por acción representa el precio actual?
 
 !!! example "Ejemplo"
-    el dividendo por acción del capítulo 3 era de 0,60 €, con un payout del 40 % sobre un beneficio neto de 75.000 €. A un precio de 18,75 €:
+    El dividendo por acción del capítulo 3 era de 0,60 €, con un payout del 40 % sobre un beneficio neto de 75.000 €. A un precio de 18,75 €:
 
 - Dividend Yield = 0,60 / 18,75 = 3,2 %.
 

@@ -67,7 +67,7 @@ Y añade una quinta, de historia:
 La quinta pregunta no se responde con opiniones. Se responde mirando cifras pasadas: ventas, beneficio operativo y beneficio por acción. Esas tres series son el corazón del primer vistazo.
 
 !!! example "Ejemplo"
-    la empresa ficticia Muebles Alba vende escritorios a oficinas. Cobra por cada escritorio y por la instalación. Las oficinas le pagan porque necesitan montar puestos de trabajo y Muebles Alba entrega e instala en una semana. En cinco años, sus ventas pasan de 800.000 € a 1.000.000 €. Con solo esos datos ya puedes decir qué hace, a quién vende, cómo cobra y que ha crecido algo. Todavía no sabes si es una buena inversión. Sabes dónde seguir mirando.
+    La empresa ficticia Muebles Alba vende escritorios a oficinas. Cobra por cada escritorio y por la instalación. Las oficinas le pagan porque necesitan montar puestos de trabajo y Muebles Alba entrega e instala en una semana. En cinco años, sus ventas pasan de 800.000 € a 1.000.000 €. Con solo esos datos ya puedes decir qué hace, a quién vende, cómo cobra y que ha crecido algo. Todavía no sabes si es una buena inversión. Sabes dónde seguir mirando.
 
 El vistazo completo cabe en cinco minutos:
 

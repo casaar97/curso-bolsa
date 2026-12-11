@@ -52,7 +52,8 @@ Nunca repitas la frase por concepto. Si no hay conceptos nuevos, omite ambos.)
 Explicación paso a paso. Cada concepto nuevo: nombre en negrita, qué es en
 1-3 frases, y un ejemplo numérico diminuto e inventado si ayuda (empresa ficticia).
 Todo ejemplo que sea un caso separado va en su propio callout, nunca mezclado
-en el párrafo de explicación:
+en el párrafo de explicación. El texto de cada callout empieza siempre por
+mayúscula:
 
 !!! example "Ejemplo"
     Ejemplo numérico inventado, en su propio bloque.
@@ -62,7 +63,8 @@ en el párrafo de explicación:
 ## El ejemplo del curso
 
 Qué empresa o caso usa la lección y qué se aprende de él, con palabras propias.
-Todo el contenido de esta sección va dentro de un único callout:
+Todo el contenido de esta sección va dentro de un único callout, y su texto
+empieza también por mayúscula:
 
 !!! example "El caso de la lección"
     El caso, con palabras propias.

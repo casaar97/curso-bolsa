@@ -43,7 +43,7 @@ Un objetivo claro ayuda a soportar los malos momentos. Si el dinero que invierte
 **Horizonte temporal** es el tiempo que puedes permitirte esperar sin tocar ese dinero. Cuanto más largo sea el horizonte, más margen hay para atravesar periodos malos.
 
 !!! example "Ejemplo"
-    dos personas invierten 1.000 € en el mismo negocio ficticio. Una necesita el dinero en tres meses para una reforma urgente. La otra no lo necesita en quince años. El negocio es el mismo, pero la situación de cada una es muy distinta. A la primera, una bajada temporal le obliga a vender con pérdidas. La segunda puede esperar a que la situación se recupere, si el negocio sigue siendo bueno.
+    Dos personas invierten 1.000 € en el mismo negocio ficticio. Una necesita el dinero en tres meses para una reforma urgente. La otra no lo necesita en quince años. El negocio es el mismo, pero la situación de cada una es muy distinta. A la primera, una bajada temporal le obliga a vender con pérdidas. La segunda puede esperar a que la situación se recupere, si el negocio sigue siendo bueno.
 
 Por eso este capítulo se llama “el origen del inversor”: antes de analizar empresas, hay que decidir desde dónde se invierte y para qué.
 
@@ -104,7 +104,7 @@ Ser socio da derechos, pero también implica compartir lo bueno y lo malo:
 - **Ser el último en cobrar si algo va mal.** Si una empresa quiebra, primero se paga a trabajadores, proveedores y prestamistas. A los socios les llega lo que quede, si queda algo.
 
 !!! example "Ejemplo"
-    la Panadería Trigo Dorado gana 20.000 € en un año y decide repartirlos entre sus dueños. Quien tiene el 1 % recibiría 200 € si el reparto es proporcional. Si en lugar de ganar pierde dinero, la parte de ese socio también pierde valor.
+    La Panadería Trigo Dorado gana 20.000 € en un año y decide repartirlos entre sus dueños. Quien tiene el 1 % recibiría 200 € si el reparto es proporcional. Si en lugar de ganar pierde dinero, la parte de ese socio también pierde valor.
 
 **Dividendo** es la parte de los beneficios que una empresa reparte entre sus socios en dinero. Es un posible resultado de ser socio, no una obligación: una empresa puede guardar los beneficios para crecer en lugar de repartirlos, y en un mal año puede no haber nada que repartir.
 
@@ -129,7 +129,7 @@ Cada acción tiene en cada momento un **precio**: lo que otro comprador está di
 **Valor** es otra cosa: es lo que la empresa vale según lo que es capaz de ganar y de lo que posee. El precio es una opinión del mercado en un momento dado; el valor depende del negocio en sí. Confundir ambos es uno de los errores más caros del principiante, y la diferencia entre precio y valor se irá puliendo en los capítulos siguientes.
 
 !!! example "Ejemplo"
-    la Panadería Trigo Dorado vale lo mismo los lunes que los martes, pero si hay muchos compradores queriendo sus acciones el martes, su precio sube ese día aunque el negocio no haya cambiado entre un día y otro.
+    La Panadería Trigo Dorado vale lo mismo los lunes que los martes, pero si hay muchos compradores queriendo sus acciones el martes, su precio sube ese día aunque el negocio no haya cambiado entre un día y otro.
 
 ### 7. Invertir frente a especular
 
@@ -143,7 +143,7 @@ Invertir y especular pueden parecer iguales desde fuera: en ambos casos alguien 
 - **Reacción ante una bajada.** Si el negocio sigue siendo bueno, al inversor una bajada de precio le preocupa menos. Al especulador, una bajada es justo lo contrario de lo que buscaba.
 
 !!! example "Ejemplo"
-    dos personas compran acciones de la misma empresa ficticia. Una lleva años estudiando su negocio y piensa mantenerlas mientras la empresa siga ganando dinero. La otra las compra porque ha subido mucho esta semana y espera venderlas la semana que viene. Mismo papel, dos actividades distintas.
+    Dos personas compran acciones de la misma empresa ficticia. Una lleva años estudiando su negocio y piensa mantenerlas mientras la empresa siga ganando dinero. La otra las compra porque ha subido mucho esta semana y espera venderlas la semana que viene. Mismo papel, dos actividades distintas.
 
 Especular no es sinónimo de ilegal ni de inmoral. Es una actividad de alto riesgo que exige conocimientos, rapidez y nervios. La advertencia para el principiante es otra: no confundir la especulación con la inversión. Quien compra creyendo que invierte, pero en realidad especula, suele tomar malas decisiones en los momentos de bajada.
 
@@ -154,7 +154,7 @@ Comprar “porque ha subido mucho y va a seguir subiendo”, sin saber qué se e
 **Rentabilidad** es la ganancia o la pérdida obtenida, expresada en porcentaje sobre el dinero invertido durante un periodo.
 
 !!! example "Ejemplo"
-    compras por 200 € y, al cabo de un año, tu parte vale 220 €. Has ganado 20 €, que sobre 200 € es una rentabilidad del 10 % en ese año. Si en lugar de 220 € vale 180 €, la rentabilidad es del −10 %.
+    Compras por 200 € y, al cabo de un año, tu parte vale 220 €. Has ganado 20 €, que sobre 200 € es una rentabilidad del 10 % en ese año. Si en lugar de 220 € vale 180 €, la rentabilidad es del −10 %.
 
 La rentabilidad puede venir de dos sitios: de que el precio de tus acciones suba, o de que la empresa te pague dividendos mientras tanto. Sumando ambas cosas se obtiene el resultado total del periodo.
 
@@ -165,7 +165,7 @@ La rentabilidad puede venir de dos sitios: de que el precio de tus acciones suba
 En el interés compuesto no solo gana lo que aportaste al principio. Gana también lo que ya habías ganado antes, porque ese dinero ya forma parte de tu capital.
 
 !!! example "Ejemplo"
-    imagina que apartas 100 € al mes durante 40 años. Sin ningún rendimiento, al final habrías aportado 100 × 480 = 48.000 €.
+    Imagina que apartas 100 € al mes durante 40 años. Sin ningún rendimiento, al final habrías aportado 100 × 480 = 48.000 €.
 
 Si además ese ahorro creciera de forma constante a un ritmo anual del 10 % —una hipótesis de cálculo, no una promesa—, el resultado aproximado sería:
 

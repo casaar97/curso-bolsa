@@ -115,7 +115,7 @@ El **fondo de comercio (goodwill)** aparece cuando una empresa compra otra pagan
 Es un activo peculiar: no se puede vender una fábrica separada de él, no genera caja por sí solo y su valor depende de que la compra salga bien. Si el negocio adquirido decepciona, la empresa puede reconocer un deterioro —una corrección a la baja— que reduce el activo y, del otro lado, el patrimonio neto. Por eso un fondo de comercio grande comparado con el patrimonio es una señal a vigilar: buena parte de lo que sostiene a los accionistas depende de que una compra pasada acierte en el futuro.
 
 !!! example "Ejemplo"
-    si el fondo de comercio de Muebles Alba fuera de 200.000 € sobre un patrimonio de 500.000 €, sería el 40 % de los fondos propios. Un deterioro de 100.000 € recortaría el patrimonio en un 20 % sin que hubiera salido un euro de caja. No es deuda ni impago; es una revisión contable de una expectativa.
+    Si el fondo de comercio de Muebles Alba fuera de 200.000 € sobre un patrimonio de 500.000 €, sería el 40 % de los fondos propios. Un deterioro de 100.000 € recortaría el patrimonio en un 20 % sin que hubiera salido un euro de caja. No es deuda ni impago; es una revisión contable de una expectativa.
 
 ### 7. Arrendamientos: cuotas futuras que se comportan como deuda
 
@@ -204,7 +204,7 @@ El **ciclo de conversión de efectivo** mide los días que pasan entre que la em
 Cada pieza se estima dividiendo la partida del balance entre su flujo anual y multiplicando por 365: días de inventario con los inventarios sobre el coste de lo vendido; días de cobro con las cuentas por cobrar sobre las ventas; días de pago con los proveedores sobre las compras —en la práctica se aproxima también con el coste de lo vendido, con la cautela de que compras y coste no coinciden si el almacén crece o se vacía—.
 
 !!! example "Ejemplo"
-    si Muebles Alba tardara 60 días en vender su inventario, 45 en cobrar a sus clientes y pagara a proveedores a 30 días, su ciclo sería 60 + 45 − 30 = 75 días. Durante esos 75 días, por cada ciclo de producción y venta, hay dinero fuera de la caja financiando almacén y créditos a clientes.
+    Si Muebles Alba tardara 60 días en vender su inventario, 45 en cobrar a sus clientes y pagara a proveedores a 30 días, su ciclo sería 60 + 45 − 30 = 75 días. Durante esos 75 días, por cada ciclo de producción y venta, hay dinero fuera de la caja financiando almacén y créditos a clientes.
 
 La lectura tiene tres caras:
 

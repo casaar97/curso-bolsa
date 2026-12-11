@@ -75,7 +75,7 @@ La escala no sustituye a la comparación importante: el retorno frente a su **co
 Hay **creación de valor** cuando la empresa gana una rentabilidad superior al coste del capital empleado para generarla. Si el ROE queda por debajo del coste del patrimonio, o el ROIC por debajo del WACC, la empresa puede crecer y aun así destruir valor: el dinero rinde menos de lo que costó conseguirlo y estaría mejor colocado en otra alternativa. Un ROE positivo no basta; tiene que superar ese listón, año tras año.
 
 !!! example "Ejemplo"
-    si una empresa tiene un WACC inventado del 8 % y un ROIC sostenido del 11,25 %, crea valor porque cada euro invertido rinde más de lo que cuesta financiarlo. Si su ROIC fuera del 6 %, crecería vendiendo más pero perdiendo valor por el camino.
+    Si una empresa tiene un WACC inventado del 8 % y un ROIC sostenido del 11,25 %, crea valor porque cada euro invertido rinde más de lo que cuesta financiarlo. Si su ROIC fuera del 6 %, crecería vendiendo más pero perdiendo valor por el camino.
 
 ### 3. La evolución manda: un año no dice casi nada
 
@@ -104,7 +104,7 @@ El numerador es el **NOPAT** (*net operating profit after taxes*): el beneficio 
 El denominador es el **capital invertido**: el patrimonio neto más la **deuda neta**. La deuda neta es la deuda financiera con coste (préstamos, bonos, créditos) menos la caja disponible. Se le resta la caja porque lo que se quiere medir es el dinero que realmente está trabajando en el negocio; penalizar a una empresa por guardar efectivo sin invertirlo mezclaría dos preguntas distintas, y esa segunda pregunta la responde el ROCE.
 
 !!! example "Ejemplo"
-    patrimonio neto de 500.000 €, deuda financiera total de 700.000 € y caja de 400.000 €.
+    Patrimonio neto de 500.000 €, deuda financiera total de 700.000 € y caja de 400.000 €.
 
 - Deuda neta = 700.000 − 400.000 = 300.000 €.
 - Capital invertido = 500.000 + 300.000 = 800.000 €.
@@ -150,7 +150,7 @@ Un retorno alto no crece nada si todo el beneficio sale de la empresa. La **tasa
 Fíjate en la conexión con el capítulo 3. El payout solo cuenta los dividendos: en Muebles Alba, 30.000 € de dividendos sobre 75.000 € de beneficio dan un payout del 40 %, y retener tras dividendos sería el 60 %. Pero las recompras también devuelven dinero al socio y reducen el patrimonio neto, así que si las cuentas como devolución —que es como las trata esta fórmula— la parte que se queda dentro baja.
 
 !!! example "Ejemplo"
-    beneficio neto de 75.000 €, dividendos de 30.000 € y recompras supuestas de 15.000 €.
+    Beneficio neto de 75.000 €, dividendos de 30.000 € y recompras supuestas de 15.000 €.
 
 - Tasa de reinversión = (75.000 − 30.000 − 15.000) ÷ 75.000 = 40 %.
 

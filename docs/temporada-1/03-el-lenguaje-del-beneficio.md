@@ -82,7 +82,7 @@ Para ponerle número a la tendencia se usa el **CAGR** (*compound annual growth 
 | Menos del 2 % | Sin crecimiento real. El negocio está estancado o retrocede en términos reales. |
 
 !!! example "Ejemplo"
-    si unas ventas se duplican en diez años, el CAGR es aproximadamente un 7 % anual. Duplicar suena a mucho, pero repartido en diez años el ritmo es el de un negocio maduro y sano, no el de un cohete.
+    Si unas ventas se duplican en diez años, el CAGR es aproximadamente un 7 % anual. Duplicar suena a mucho, pero repartido en diez años el ritmo es el de un negocio maduro y sano, no el de un cohete.
 
 La escala no es un examen que se aprueba o se suspende. Un crecimiento muy alto necesita explicación: puede venir de un boom temporal, de compras de empresas, de deuda o de una política agresiva. Pregunta siempre qué lo impulsó y si fue orgánico o comprado. Y si las ventas caen, la pregunta es el motivo: sector en declive, parte baja del ciclo, venta de una división, reorganización del negocio o simple pérdida de competitividad. De la respuesta depende si la empresa merece seguir en tu radar.
 
@@ -152,7 +152,7 @@ La pista más potente de este bloque es qué pasa cuando bajan las ventas. Compa
 - Si el margen se hunde en cuanto las ventas caen un poco, la empresa carga con muchos **costes fijos** que no puede recortar —sueldos, oficinas, maquinaria, logística— aunque venda menos. Es más vulnerable en una crisis larga y puede entrar en pérdidas con facilidad.
 
 !!! example "Ejemplo"
-    dos empresas pierden el 10 % de ventas en un mal año. Una reduce sus gastos operativos casi en la misma proporción y su margen operativo apenas se mueve. La otra mantiene los mismos gastos y su margen se desploma. Las ventas de las dos cayeron igual; la diferencia es la estructura de costes, y solo se ve mirando el margen en los años malos.
+    Dos empresas pierden el 10 % de ventas en un mal año. Una reduce sus gastos operativos casi en la misma proporción y su margen operativo apenas se mueve. La otra mantiene los mismos gastos y su margen se desploma. Las ventas de las dos cayeron igual; la diferencia es la estructura de costes, y solo se ve mirando el margen en los años malos.
 
 ### 5. Beneficio neto y margen neto: el escalón que más engaña
 
@@ -179,7 +179,7 @@ Ya viste el BPA básico en el capítulo 2: el beneficio total dividido entre el 
 La idea es contar el reparto como si esas posibles acciones ya estuvieran en circulación. Si mañana aparecen, tu parte del beneficio total será menor, y el BPA diluido ya lo anticipa. Por eso es la versión más prudente y realista, y la que la lección recomienda usar siempre al hablar de BPA.
 
 !!! example "Ejemplo"
-    beneficio neto de 75.000 €. Con 50.000 acciones actuales, el BPA básico sería 1,50 €. Si contamos también 10.000 acciones potenciales de planes de incentivos, el denominador diluido es 60.000 y el BPA diluido baja a 1,25 €. La empresa gana lo mismo; lo que cambia es cuántas bocas podrían repartirse ese beneficio.
+    Beneficio neto de 75.000 €. Con 50.000 acciones actuales, el BPA básico sería 1,50 €. Si contamos también 10.000 acciones potenciales de planes de incentivos, el denominador diluido es 60.000 y el BPA diluido baja a 1,25 €. La empresa gana lo mismo; lo que cambia es cuántas bocas podrían repartirse ese beneficio.
 
 Lo que buscas en este bloque es una evolución, no una cifra mágica:
 
