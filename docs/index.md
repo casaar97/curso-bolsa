@@ -19,7 +19,7 @@ Aprender a filtrar empresas con criterio antes de valorar nada.
 - [x] [2. Empezar a ver](temporada-1/02-empezar-a-ver.md)
 - [x] [3. El lenguaje del beneficio](temporada-1/03-el-lenguaje-del-beneficio.md)
 - [x] [4. Midiendo las estimaciones](temporada-1/04-midiendo-las-estimaciones.md)
-- [ ] 5. Indicadores de calidad
+- [x] [5. Indicadores de calidad](temporada-1/05-indicadores-de-calidad.md)
 - [ ] 6. Exploradores del balance
 - [ ] 7. Flujos de efectivo
 - [ ] 8. La checklist de filtrado
