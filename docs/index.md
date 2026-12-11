@@ -18,42 +18,42 @@ el [glosario general](glosario.md), que dice en qué capítulo se explica cada t
 
 Aprender a filtrar empresas con criterio antes de valorar nada.
 
-- [x] [1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md)
-- [x] [2. Empezar a ver](temporada-1/02-empezar-a-ver.md)
-- [x] [3. El lenguaje del beneficio](temporada-1/03-el-lenguaje-del-beneficio.md)
-- [x] [4. Midiendo las estimaciones](temporada-1/04-midiendo-las-estimaciones.md)
-- [x] [5. Indicadores de calidad](temporada-1/05-indicadores-de-calidad.md)
-- [x] [6. Exploradores del balance](temporada-1/06-exploradores-del-balance.md)
-- [x] [7. Flujos de efectivo](temporada-1/07-flujos-de-efectivo.md)
-- [x] [8. La checklist de filtrado](temporada-1/08-la-checklist-de-filtrado.md)
-- [x] [9. Ejercicios prácticos I](temporada-1/09-ejercicios-practicos-i.md)
-- [x] [10. Ejercicios prácticos II](temporada-1/10-ejercicios-practicos-ii.md)
+- [1. El origen del inversor](temporada-1/01-el-origen-del-inversor.md)
+- [2. Empezar a ver](temporada-1/02-empezar-a-ver.md)
+- [3. El lenguaje del beneficio](temporada-1/03-el-lenguaje-del-beneficio.md)
+- [4. Midiendo las estimaciones](temporada-1/04-midiendo-las-estimaciones.md)
+- [5. Indicadores de calidad](temporada-1/05-indicadores-de-calidad.md)
+- [6. Exploradores del balance](temporada-1/06-exploradores-del-balance.md)
+- [7. Flujos de efectivo](temporada-1/07-flujos-de-efectivo.md)
+- [8. La checklist de filtrado](temporada-1/08-la-checklist-de-filtrado.md)
+- [9. Ejercicios prácticos I](temporada-1/09-ejercicios-practicos-i.md)
+- [10. Ejercicios prácticos II](temporada-1/10-ejercicios-practicos-ii.md)
 
 ### Temporada 2 — El arte del análisis
 
 Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 
-- [x] [1. Trazar la historia](temporada-2/01-trazar-la-historia.md)
-- [ ] 2. Anatomía de un informe anual I
-- [ ] 3. Anatomía de un informe anual II
-- [ ] 4. Anatomía de un informe anual III
-- [ ] 5. Anatomía de un informe anual IV
-- [ ] 6. Las voces del poder I
-- [ ] 7. Las voces del poder II
-- [ ] 8. Las voces del poder III
-- [ ] 9. Informe anual europeo
+- [1. Trazar la historia](temporada-2/01-trazar-la-historia.md)
+- 2. Anatomía de un informe anual I
+- 3. Anatomía de un informe anual II
+- 4. Anatomía de un informe anual III
+- 5. Anatomía de un informe anual IV
+- 6. Las voces del poder I
+- 7. Las voces del poder II
+- 8. Las voces del poder III
+- 9. Informe anual europeo
 
 ### Temporada 3 — La tesis de inversión
 
 Convertir el análisis en una tesis con proyecciones y valoración.
 
-- [ ] 1. Estructura de una tesis de inversión
-- [ ] 2. Modelización de empresas I
-- [ ] 3. Modelización de empresas II
-- [ ] 4. Modelización de empresas III
-- [ ] 5. Modelización de empresas IV
-- [ ] 6. Valoración por descuento de flujos de caja (DFC)
-- [ ] 7. Valoración por retornos sobre el capital
+- 1. Estructura de una tesis de inversión
+- 2. Modelización de empresas I
+- 3. Modelización de empresas II
+- 4. Modelización de empresas III
+- 5. Modelización de empresas IV
+- 6. Valoración por descuento de flujos de caja (DFC)
+- 7. Valoración por retornos sobre el capital
 
 ### Fuera de esta primera fase
 
