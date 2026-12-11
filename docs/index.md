@@ -41,7 +41,7 @@ Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 - [6. Las voces del poder I](temporada-2/06-las-voces-del-poder-i.md)
 - [7. Las voces del poder II](temporada-2/07-las-voces-del-poder-ii.md)
 - [8. Las voces del poder III](temporada-2/08-las-voces-del-poder-iii.md)
-- 9. Informe anual europeo
+- [9. Informe anual europeo](temporada-2/09-informe-anual-europeo.md)
 
 ### Temporada 3 — La tesis de inversión
 
