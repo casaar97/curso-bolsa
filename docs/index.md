@@ -48,7 +48,7 @@ Análisis profundo: informes anuales, llamadas de resultados e Investor Days.
 Convertir el análisis en una tesis con proyecciones y valoración.
 
 - [1. Estructura de una tesis de inversión](temporada-3/01-estructura-de-una-tesis.md)
-- 2. Modelización de empresas I
+- [2. Modelización de empresas I](temporada-3/02-modelizacion-i.md)
 - 3. Modelización de empresas II
 - 4. Modelización de empresas III
 - 5. Modelización de empresas IV
